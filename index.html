@@ -1,0 +1,2046 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>賴先生｜保險存摺保單整理與分類分析｜問大師家族辦公室</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --cream: #F9F5F0;
+      --cream-dark: #F1EAE0;
+      --card-bg: #FFFFFF;
+      --deepbrown: #3E2115;
+      --warmbrown: #8C5E3C;
+      --gold: #C5A059;
+      --gold-light: #F7EFE0;
+      --gold-dark: #A57F39;
+      --text-muted: #6B5347;
+      --border: #E5D9C8;
+      --border-soft: #EFE6D8;
+
+      --life-color: #D99B26;
+      --life-bg: #FEF7E6;
+      --life-border: #F2D794;
+      --health-color: #1D88B8;
+      --health-bg: #EDF7FC;
+      --health-border: #B3DCEB;
+      --accident-color: #D96B43;
+      --accident-bg: #FDF1EC;
+      --accident-border: #F0C4B4;
+      --inactive-color: #7A726D;
+      --inactive-bg: #F2EFEA;
+      --inactive-border: #D9D2CB;
+
+      --shadow-sm: 0 2px 8px rgba(62, 33, 21, 0.05);
+      --shadow-md: 0 6px 20px rgba(62, 33, 21, 0.08);
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+      background-color: var(--cream);
+      color: var(--deepbrown);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-serif {
+      font-family: 'Noto Serif TC', 'Noto Sans TC', serif;
+    }
+
+    /* ===== Top Accent & Header ===== */
+    .top-gold-bar {
+      height: 5px;
+      background: linear-gradient(90deg, var(--deepbrown) 0%, var(--gold) 35%, #E0C280 65%, var(--warmbrown) 100%);
+    }
+
+    .site-header {
+      background: linear-gradient(135deg, #FFFFFF 0%, #FBF7F1 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 20px 24px;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--warmbrown);
+      margin-bottom: 8px;
+    }
+
+    .privacy-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--gold-light);
+      color: var(--deepbrown);
+      border: 1px solid rgba(197, 160, 89, 0.45);
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .site-title {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 3.6vw, 34px);
+      font-weight: 900;
+      line-height: 1.25;
+      color: var(--deepbrown);
+      letter-spacing: 0.02em;
+    }
+
+    .site-subtitle {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 14px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+      margin-top: 4px;
+    }
+
+    .btn-print {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--deepbrown);
+      color: #FFFFFF;
+      border: 1px solid var(--deepbrown);
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-print:hover {
+      background: #532D1E;
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-print svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    /* ===== Main Sections ===== */
+    main {
+      padding: 24px 20px 48px;
+    }
+
+    .section {
+      margin-bottom: 24px;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      border-left: 4px solid var(--gold);
+      padding-left: 12px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--deepbrown);
+    }
+
+    .section-heading span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* ===== KPI Cards ===== */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .kpi-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .kpi-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--gold);
+    }
+
+    .kpi-card.kpi-life::before { background: var(--life-color); }
+    .kpi-card.kpi-health::before { background: var(--health-color); }
+    .kpi-card.kpi-muted::before { background: var(--inactive-color); }
+
+    .kpi-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .kpi-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--warmbrown);
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .kpi-value {
+      font-size: clamp(24px, 2.8vw, 30px);
+      font-weight: 900;
+      color: var(--deepbrown);
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+
+    .kpi-value small {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-left: 3px;
+    }
+
+    .kpi-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    /* ===== Charts Grid ===== */
+    .charts-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .panel-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .panel-title-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .panel-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--deepbrown);
+    }
+
+    .panel-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .doughnut-layout {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .doughnut-box {
+      position: relative;
+      width: 200px;
+      height: 200px;
+      margin: 0 auto;
+    }
+
+    .doughnut-center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      text-align: center;
+    }
+
+    .doughnut-center .dc-num {
+      font-size: 32px;
+      font-weight: 900;
+      color: var(--deepbrown);
+      line-height: 1.05;
+    }
+
+    .doughnut-center .dc-lbl {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .legend-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-soft);
+      background: #FCF9F5;
+    }
+
+    .legend-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--deepbrown);
+    }
+
+    .legend-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .legend-right {
+      text-align: right;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--deepbrown);
+      white-space: nowrap;
+    }
+
+    .legend-right span {
+      display: block;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .bar-box {
+      position: relative;
+      height: 240px;
+      width: 100%;
+    }
+
+    /* ===== Attribute Summary Strip ===== */
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .summary-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .summary-card h3 {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--deepbrown);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .stacked-bar {
+      display: flex;
+      height: 12px;
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--cream-dark);
+      gap: 2px;
+    }
+
+    .stacked-seg {
+      height: 100%;
+      transition: width 0.35s ease;
+    }
+
+    .summary-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .summary-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .summary-row-left {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--deepbrown);
+      font-weight: 500;
+    }
+
+    .swatch {
+      width: 9px;
+      height: 9px;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+
+    .summary-row strong {
+      color: var(--deepbrown);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .group-note-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .group-note-item {
+      padding-left: 10px;
+      border-left: 2px solid var(--gold);
+    }
+
+    .group-note-item strong {
+      color: var(--deepbrown);
+    }
+
+    /* ===== Sticky Controls Bar ===== */
+    .controls-sticky {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(249, 245, 240, 0.96);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      padding: 12px 0;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .controls-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .controls-row-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .tab-group {
+      display: inline-flex;
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.18s;
+      white-space: nowrap;
+    }
+
+    .tab-btn:hover {
+      color: var(--deepbrown);
+      background: rgba(197, 160, 89, 0.12);
+    }
+
+    .tab-btn.active {
+      background: var(--deepbrown);
+      color: #FFFFFF;
+      box-shadow: 0 2px 6px rgba(62, 33, 21, 0.18);
+    }
+
+    .status-pills {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .pill-btn {
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s;
+      white-space: nowrap;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--gold);
+      color: var(--deepbrown);
+    }
+
+    .pill-btn.active {
+      background: var(--gold-light);
+      border-color: var(--gold);
+      color: var(--deepbrown);
+      font-weight: 700;
+    }
+
+    .controls-row-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 220px;
+      max-width: 460px;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--warmbrown);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 8px 34px 8px 36px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #FCF9F5;
+      color: var(--deepbrown);
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
+      transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+    }
+
+    .search-input:focus {
+      border-color: var(--gold);
+      background: #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(197, 160, 89, 0.18);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: var(--cream-dark);
+      color: var(--deepbrown);
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      font-size: 13px;
+      line-height: 1;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .search-clear.visible {
+      display: flex;
+    }
+
+    .controls-right-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .result-count {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .result-count strong {
+      color: var(--deepbrown);
+      font-weight: 800;
+    }
+
+    .density-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--cream);
+    }
+
+    .density-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 11px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.18s;
+    }
+
+    .density-btn.active {
+      background: var(--warmbrown);
+      color: #FFFFFF;
+    }
+
+    /* ===== Policy Groups & Cards ===== */
+    .policy-group {
+      margin-bottom: 22px;
+      break-inside: auto;
+    }
+
+    .group-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 16px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--gold);
+      border-radius: var(--radius-md);
+      margin-bottom: 12px;
+      box-shadow: var(--shadow-sm);
+      flex-wrap: wrap;
+    }
+
+    .group-header.cat-life { border-left-color: var(--life-color); }
+    .group-header.cat-health { border-left-color: var(--health-color); }
+    .group-header.cat-accident { border-left-color: var(--accident-color); }
+
+    .group-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .group-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--deepbrown);
+    }
+
+    .group-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .group-count-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--gold-light);
+      color: var(--deepbrown);
+      border: 1px solid rgba(197, 160, 89, 0.35);
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .policy-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      position: relative;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.18s, box-shadow 0.18s;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .policy-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .policy-card.is-inactive {
+      background: #FAF8F6;
+      border-style: dashed;
+      border-color: var(--inactive-border);
+      opacity: 0.9;
+    }
+
+    .card-ribbon {
+      width: 8px;
+      flex-shrink: 0;
+      background: var(--gold);
+    }
+
+    .card-ribbon.cat-life { background: var(--life-color); }
+    .card-ribbon.cat-health { background: var(--health-color); }
+    .card-ribbon.cat-accident { background: var(--accident-color); }
+    .policy-card.is-inactive .card-ribbon { background: var(--inactive-color); }
+
+    .card-body {
+      padding: 15px 16px 14px;
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .card-badges {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .badge-cluster {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      line-height: 1.4;
+      white-space: nowrap;
+    }
+
+    .badge-main {
+      background: var(--deepbrown);
+      color: #FFFFFF;
+    }
+
+    .badge-rider {
+      background: #F4EAE0;
+      color: var(--warmbrown);
+      border: 1px solid #DECBB8;
+    }
+
+    .badge-cat-life {
+      background: var(--life-bg);
+      color: #8C5F0B;
+      border: 1px solid var(--life-border);
+    }
+
+    .badge-cat-health {
+      background: var(--health-bg);
+      color: #135E80;
+      border: 1px solid var(--health-border);
+    }
+
+    .badge-cat-accident {
+      background: var(--accident-bg);
+      color: #9A4121;
+      border: 1px solid var(--accident-border);
+    }
+
+    .badge-format {
+      background: #F7F3EE;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      font-weight: 600;
+    }
+
+    .badge-status-active {
+      background: #EAF5EE;
+      color: #1E6B3A;
+      border: 1px solid #B7DEC4;
+      border-radius: 999px;
+      padding: 2px 9px;
+    }
+
+    .badge-status-inactive {
+      background: var(--inactive-bg);
+      color: var(--inactive-color);
+      border: 1px solid var(--inactive-border);
+      border-radius: 999px;
+      padding: 2px 9px;
+    }
+
+    .card-insurer-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .insurer-name {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--warmbrown);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .insurer-type-tag {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 0 5px;
+    }
+
+    .policy-no {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--cream);
+      border: 1px solid var(--border-soft);
+      padding: 1px 7px;
+      border-radius: 5px;
+    }
+
+    .policy-name {
+      margin: 0;
+      font-size: 15.5px;
+      font-weight: 800;
+      line-height: 1.4;
+      color: var(--deepbrown);
+    }
+
+    .policy-card.is-inactive .policy-name {
+      color: #5C5550;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      padding: 9px 10px;
+      background: #FCF9F5;
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      font-size: 12px;
+    }
+
+    .meta-cell-label {
+      font-size: 10.5px;
+      color: var(--text-muted);
+      display: block;
+    }
+
+    .meta-cell-value {
+      font-weight: 700;
+      color: var(--deepbrown);
+      word-break: break-word;
+    }
+
+    .tags-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .feature-tag {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--deepbrown);
+      background: var(--gold-light);
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .policy-note {
+      margin: 0;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--text-muted);
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+    }
+
+    /* ===== Bundled Group Container (for Insurer View) ===== */
+    .subgroup-box {
+      background: #F4EDE2;
+      border: 1px solid #E1D3BE;
+      border-radius: var(--radius-md);
+      padding: 12px;
+      grid-column: 1 / -1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      break-inside: avoid;
+    }
+
+    .subgroup-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--deepbrown);
+      padding: 0 2px;
+    }
+
+    .subgroup-badge {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--warmbrown);
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .subgroup-riders {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      padding-left: 16px;
+      border-left: 3px solid var(--gold);
+    }
+
+    .subgroup-peers {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    /* ===== Table View ===== */
+    .table-wrap {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow-x: auto;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .policy-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      min-width: 820px;
+    }
+
+    .policy-table thead th {
+      background: #F5EDE1;
+      color: var(--deepbrown);
+      font-weight: 700;
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 2px solid var(--gold);
+      white-space: nowrap;
+      font-size: 12px;
+    }
+
+    .policy-table tbody td {
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border-soft);
+      vertical-align: top;
+      color: var(--deepbrown);
+    }
+
+    .policy-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .policy-table tbody tr:hover {
+      background: #FCF9F5;
+    }
+
+    .policy-table tbody tr.row-inactive {
+      background: #FAF8F6;
+      color: var(--inactive-color);
+    }
+
+    .table-note-small {
+      display: block;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    /* ===== Empty State ===== */
+    .empty-state {
+      background: var(--card-bg);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius-lg);
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .empty-state p {
+      margin: 0 0 14px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--deepbrown);
+    }
+
+    .btn-reset {
+      background: var(--gold-light);
+      color: var(--deepbrown);
+      border: 1px solid var(--gold);
+      border-radius: 8px;
+      padding: 8px 16px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-reset:hover {
+      background: #EFE2C6;
+    }
+
+    /* ===== Disclaimer & Footer ===== */
+    .disclaimer-box {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--warmbrown);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      margin-top: 28px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    .disclaimer-box h3 {
+      margin: 0 0 6px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--deepbrown);
+    }
+
+    .disclaimer-box ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .disclaimer-box li + li {
+      margin-top: 3px;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border);
+      background: #F4EDE2;
+      padding: 20px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .site-footer strong {
+      color: var(--deepbrown);
+      font-weight: 800;
+      letter-spacing: 0.05em;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 980px) {
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .charts-grid {
+        grid-template-columns: 1fr;
+      }
+      .summary-strip {
+        grid-template-columns: 1fr;
+      }
+      .cards-grid,
+      .subgroup-riders,
+      .subgroup-peers {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .site-header {
+        padding: 20px 14px 18px;
+      }
+      main {
+        padding: 18px 14px 36px;
+      }
+      .kpi-grid {
+        gap: 10px;
+      }
+      .kpi-card {
+        padding: 14px 14px;
+      }
+      .doughnut-layout {
+        grid-template-columns: 1fr;
+      }
+      .doughnut-box {
+        width: 180px;
+        height: 180px;
+      }
+      .controls-sticky {
+        position: static;
+      }
+      .tab-group {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .tab-btn {
+        flex: 1;
+        padding: 7px 6px;
+        font-size: 12px;
+        text-align: center;
+      }
+      .meta-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .subgroup-riders {
+        padding-left: 10px;
+      }
+    }
+
+    /* ===== Print / PDF Optimization ===== */
+    @media print {
+      @page {
+        size: A4;
+        margin: 12mm;
+      }
+      body {
+        background: #FFFFFF !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        font-size: 11px;
+      }
+      .header-actions,
+      .controls-sticky {
+        display: none !important;
+      }
+      .site-header {
+        padding: 12px 0 14px;
+        background: #FFFFFF !important;
+        border-bottom: 2px solid var(--gold);
+      }
+      main {
+        padding: 14px 0 10px;
+      }
+      .kpi-grid {
+        grid-template-columns: repeat(4, 1fr) !important;
+        gap: 8px;
+      }
+      .kpi-card,
+      .panel-card,
+      .summary-card,
+      .policy-card,
+      .group-header,
+      .subgroup-box,
+      .disclaimer-box {
+        box-shadow: none !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .charts-grid {
+        grid-template-columns: 1fr 1.25fr !important;
+        gap: 10px;
+      }
+      .doughnut-layout {
+        grid-template-columns: 150px 1fr !important;
+        gap: 12px;
+      }
+      .doughnut-box {
+        width: 150px !important;
+        height: 150px !important;
+      }
+      .bar-box {
+        height: 200px !important;
+      }
+      .summary-strip {
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 8px;
+      }
+      .cards-grid,
+      .subgroup-riders,
+      .subgroup-peers {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 8px;
+      }
+      .policy-group {
+        margin-bottom: 14px;
+      }
+      .site-footer {
+        background: #FFFFFF !important;
+        border-top: 1px solid var(--border);
+        padding: 10px 0 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-gold-bar"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <div class="brand-eyebrow">
+          <span>保險存摺整理報告</span>
+          <span class="privacy-badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            已去識別化處理
+          </span>
+        </div>
+        <h1 class="site-title font-serif">賴先生｜保險存摺保單整理與分類分析</h1>
+        <p class="site-subtitle">
+          <span>去識別化清單整理・客觀險種結構分析</span>
+          <span>｜</span>
+          <span>整理日期：2026/12/23</span>
+          <span>｜</span>
+          <span>資料來源：壽險公會保險存摺截圖（共 15 筆紀錄）</span>
+        </p>
+      </div>
+      <div class="header-actions">
+        <button type="button" class="btn-print" onclick="window.print()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          列印／另存 PDF
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <!-- Section 1: KPI Overview -->
+      <section class="section" aria-label="總覽數據">
+        <div class="section-heading">
+          <h2>總覽數據摘要</h2>
+          <span>預設以 13 筆有效保單為統計基礎</span>
+        </div>
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">有效保單筆數</div>
+            <div class="kpi-value">13<small>筆</small></div>
+            <div class="kpi-desc">主約 10 筆・附約 3 筆（附約集中於台灣人壽同一保單號）</div>
+          </div>
+          <div class="kpi-card kpi-health">
+            <div class="kpi-label">承保保險公司</div>
+            <div class="kpi-value">8<small>家</small></div>
+            <div class="kpi-desc">壽險公司 7 家・產險公司 1 家</div>
+          </div>
+          <div class="kpi-card kpi-life">
+            <div class="kpi-label">保障期間性質（有效）</div>
+            <div class="kpi-value">8<small>終身</small> / 5<small>定期</small></div>
+            <div class="kpi-desc">終身型 61.5%（人壽 5、健康 3）・一年期定期 38.5%（傷害 5）</div>
+          </div>
+          <div class="kpi-card kpi-muted">
+            <div class="kpi-label">歷史失效紀錄</div>
+            <div class="kpi-value">2<small>筆</small></div>
+            <div class="kpi-desc">皆為富邦產物「新十全大補」前兩年度續保紀錄</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Objective Charts & Structure Strip -->
+      <section class="section" aria-label="客觀結構分析圖表">
+        <div class="section-heading">
+          <h2>客觀險種與屬性結構</h2>
+          <span>依有效保單（13 筆）計算占比，並加註歷史失效紀錄</span>
+        </div>
+
+        <div class="charts-grid">
+          <div class="panel-card">
+            <div class="panel-title-row">
+              <h3 class="panel-title">險種大類分布</h3>
+              <span class="panel-meta">有效保單 13 筆</span>
+            </div>
+            <div class="doughnut-layout">
+              <div class="doughnut-box">
+                <canvas id="categoryChart" aria-label="有效保單險種大類分布環形圖"></canvas>
+                <div class="doughnut-center">
+                  <div class="dc-num">13</div>
+                  <div class="dc-lbl">有效保單筆數</div>
+                </div>
+              </div>
+              <div class="legend-list" id="categoryLegend"></div>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-title-row">
+              <h3 class="panel-title">各保險公司有效保單筆數</h3>
+              <span class="panel-meta">共 8 家承保機構</span>
+            </div>
+            <div class="bar-box">
+              <canvas id="insurerChart" aria-label="各保險公司有效保單筆數橫向長條圖"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="summary-strip">
+          <div class="summary-card">
+            <h3>
+              <span class="swatch" style="background: var(--gold);"></span>
+              要保人歸屬結構
+            </h3>
+            <div class="stacked-bar" aria-hidden="true">
+              <div class="stacked-seg" style="width: 76.92%; background: var(--deepbrown);"></div>
+              <div class="stacked-seg" style="width: 15.38%; background: var(--life-color);"></div>
+              <div class="stacked-seg" style="width: 7.69%; background: var(--accident-color);"></div>
+            </div>
+            <div class="summary-rows">
+              <div class="summary-row">
+                <span class="summary-row-left"><span class="swatch" style="background: var(--deepbrown);"></span>本人（賴O弘）</span>
+                <strong>10 筆（76.9%）</strong>
+              </div>
+              <div class="summary-row">
+                <span class="summary-row-left"><span class="swatch" style="background: var(--life-color);"></span>非本人（吳OOOOOOO）</span>
+                <strong>2 筆（15.4%）</strong>
+              </div>
+              <div class="summary-row">
+                <span class="summary-row-left"><span class="swatch" style="background: var(--accident-color);"></span>非本人（吳O桂）</span>
+                <strong>1 筆有效（另 2 筆失效）</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="summary-card">
+            <h3>
+              <span class="swatch" style="background: var(--health-color);"></span>
+              保單形式分布
+            </h3>
+            <div class="stacked-bar" aria-hidden="true">
+              <div class="stacked-seg" style="width: 84.62%; background: var(--warmbrown);"></div>
+              <div class="stacked-seg" style="width: 15.38%; background: var(--health-color);"></div>
+            </div>
+            <div class="summary-rows">
+              <div class="summary-row">
+                <span class="summary-row-left"><span class="swatch" style="background: var(--warmbrown);"></span>紙本保單</span>
+                <strong>11 筆（84.6%）</strong>
+              </div>
+              <div class="summary-row">
+                <span class="summary-row-left"><span class="swatch" style="background: var(--health-color);"></span>電子保單（已存證）</span>
+                <strong>2 筆有效（另 2 筆失效）</strong>
+              </div>
+              <div class="summary-row">
+                <span class="summary-row-left"><span class="swatch" style="background: var(--inactive-color);"></span>電子已存證有效公司</span>
+                <strong>友邦人壽、富邦產物</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="summary-card">
+            <h3>
+              <span class="swatch" style="background: var(--accident-color);"></span>
+              同號群組與續保脈絡
+            </h3>
+            <div class="group-note-list">
+              <div class="group-note-item"><strong>台灣人壽 10****3170：</strong>1 張傷害主約（-01）搭配 3 張一年期傷害附約，共 4 筆有效紀錄。</div>
+              <div class="group-note-item"><strong>富邦人壽 L1****5934：</strong>同組保單號 -01、-02 雙終身主約（要保人皆為吳OOOOOOO）。</div>
+              <div class="group-note-item"><strong>富邦產物新十全大補：</strong>近三年度連續續保軌跡（CH****0684 → 06****0179 → 06****1877）。</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Interactive Controls & Policy List -->
+      <section class="section" aria-label="保單互動篩選清單">
+        <div class="section-heading">
+          <h2>保單明細清單</h2>
+          <span>支援三大分類視角、狀態切換、關鍵字搜尋與卡片／總表檢視</span>
+        </div>
+
+        <div class="controls-sticky">
+          <div class="controls-box">
+            <div class="controls-row-top">
+              <div class="tab-group" role="tablist" aria-label="分類視角切換">
+                <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-group="category">依險種大類</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-group="insurer">依保險公司歸戶</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-group="policyholder">依要保人區分</button>
+              </div>
+              <div class="status-pills" role="group" aria-label="有效與失效狀態篩選">
+                <button type="button" class="pill-btn active" data-status="有效">僅看有效 (13)</button>
+                <button type="button" class="pill-btn" data-status="全部">全部含失效 (15)</button>
+                <button type="button" class="pill-btn" data-status="失效">僅看失效 (2)</button>
+              </div>
+            </div>
+            <div class="controls-row-bottom">
+              <div class="search-wrap">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input type="text" id="searchInput" class="search-input" placeholder="搜尋公司、商品名稱、保單末四碼、標籤（如：終身、實支、長照）..." aria-label="搜尋保單" />
+                <button type="button" id="searchClear" class="search-clear" title="清除搜尋" aria-label="清除搜尋">×</button>
+              </div>
+              <div class="controls-right-meta">
+                <div class="result-count" id="resultCount">目前顯示 <strong>13</strong> 筆保單</div>
+                <div class="density-toggle" role="group" aria-label="檢視模式切換">
+                  <button type="button" class="density-btn active" data-view="cards">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+                    詳細卡片
+                  </button>
+                  <button type="button" class="density-btn" data-view="table">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+                    精簡總表
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="policyContainer" aria-live="polite"></div>
+      </section>
+
+      <!-- Disclaimer -->
+      <aside class="disclaimer-box" aria-label="備註與資料說明">
+        <h3>備註與資料說明</h3>
+        <ul>
+          <li>本報告係依據中華民國人壽保險商業同業公會「保險存摺」清單截圖進行<strong>去識別化整理與客觀險種分類</strong>，不含未截圖資料或保單價值試算。</li>
+          <li>姓名與保單號碼均已隱碼處理（保留前 2 碼、後 4 碼及同組後綴），並未於本網頁存放任何原始影像檔案。</li>
+          <li>依「保險存摺」系統規定，失效契約紀錄以會員公司上傳日起<strong>兩年內</strong>之人身保險契約為限。</li>
+          <li>每筆保單之商品性質白話註解僅供快速理解商品名稱與險種屬性，<strong>實際保障範圍、保險金額、繳費年期及給付條件以各保險公司正式保單條款為準</strong>。</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <strong>問大師家族辦公室</strong>｜整理日期 2026-12-23｜去識別化保單整理與分類分析報告
+    </div>
+  </footer>
+
+  <script>
+    const POLICIES = [
+      { id: 1, category: "人壽保險", insurer: "友邦人壽", insurerType: "壽險", name: "友邦人壽滿扶保利率變動型終身保險", contractType: "主約", format: "電子保單", certified: true, status: "有效", maskedNo: "K0****1118", groupKey: "K0****1118", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["利變終身壽險", "失能扶助型態", "電子已存證"], note: "利率變動型終身人壽保險主約，具備終身壽險保障與宣告利率回饋機制；商品名稱含「扶保」，屬兼顧身故／失能扶助設計之終身型主約（實際給付項目與條件以保單條款為準）。" },
+      { id: 2, category: "人壽保險", insurer: "宏泰人壽", insurerType: "壽險", name: "宏泰人壽宏觀人生終身壽險(不分紅保單)", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "11****2933", groupKey: "11****2933", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["終身壽險", "不分紅"], note: "傳統型不分紅終身壽險主約，保障期間涵蓋終身，核心提供身故與完全失能保險金（實際給付項目以保單條款為準）。" },
+      { id: 3, category: "人壽保險", insurer: "富邦人壽", insurerType: "壽險", name: "富邦平準終身壽險", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "L1****5934-01", groupKey: "L1****5934", policyholder: "吳OOOOOOO", policyholderGroup: "非本人（吳OOOOOOO）", insured: "賴O弘", termType: "終身型", tags: ["平準型終身壽險", "同號系列 -01"], note: "傳統平準保額型終身壽險主約，保障額度於有效期間內維持固定；與同組保單號 -02 同屬要保人吳OOOOOOO名下之富邦人壽終身主約。" },
+      { id: 4, category: "人壽保險", insurer: "富邦人壽", insurerType: "壽險", name: "富邦終身壽險（丙型）", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "L1****5934-02", groupKey: "L1****5934", policyholder: "吳OOOOOOO", policyholderGroup: "非本人（吳OOOOOOO）", insured: "賴O弘", termType: "終身型", tags: ["終身壽險（丙型）", "同號系列 -02"], note: "傳統終身壽險主約（丙型之給付結構依早年商品條款約定為準）；與同組保單號 -01 並列為同一要保人名下之富邦人壽終身主約。" },
+      { id: 5, category: "人壽保險", insurer: "遠雄人壽", insurerType: "壽險", name: "遠雄人壽雄安心終身保險(106)FX7", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "10****0666", groupKey: "10****0666", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["終身壽險", "106年版 FX7"], note: "民國 106 年版（商品代碼 FX7）終身壽險主約，提供終身身故與完全失能保障，屬標準型終身壽險主約。" },
+      { id: 6, category: "健康保險", insurer: "元大人壽", insurerType: "壽險", name: "元大人壽終身防癌健康保險", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "HV****0012", groupKey: "HV****0012", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["終身防癌", "健康險主約"], note: "專為癌症風險設計之終身型健康保險主約，通常涵蓋初次罹癌及／或癌症治療相關定額給付項目（具體給付方式依條款為準）。" },
+      { id: 7, category: "健康保險", insurer: "南山人壽", insurerType: "壽險", name: "南山人壽新終身醫療保險", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "N2****7240", groupKey: "N2****7240", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["終身醫療", "定額型住院手術"], note: "傳統終身型醫療健康保險主約，一般採住院日額與手術定額給付機制，提供終身期間之基礎住院與手術醫療補助。" },
+      { id: 8, category: "健康保險", insurer: "南山人壽", insurerType: "壽險", name: "南山人壽美滿人生長期照顧終身保險", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "U0****0922", groupKey: "U0****0922", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["終身長期照顧", "長照給付"], note: "長期照顧終身健康保險主約，於符合生理功能障礙或認知功能障礙之長期照顧狀態時，依約提供一次性及／或定期分期照護給付。" },
+      { id: 9, category: "傷害保險", insurer: "台灣人壽", insurerType: "壽險", name: "台灣人壽好易保一年定期傷害保險", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "10****3170-01", groupKey: "10****3170", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "一年期定期", tags: ["一年期意外主約", "附約載體"], note: "一年期定期傷害（意外）保險主約，針對非由疾病引起之外來突發意外事故提供身故與失能保障，並為同保單號下 3 張傷害附約之主約基礎。" },
+      { id: 10, category: "傷害保險", insurer: "台灣人壽", insurerType: "壽險", name: "台灣人壽好扶氣一年定期重大傷害失能扶助保險給付附加條款 (本人)", contractType: "附約", format: "紙本保單", certified: false, status: "有效", maskedNo: "10****3170", groupKey: "10****3170", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "一年期定期", tags: ["意外重大失能扶助", "一年期附約"], note: "附加於台灣人壽傷害主約（10****3170）下之一年期附加條款，針對意外導致之重大失能提供失能扶助金給付。" },
+      { id: 11, category: "傷害保險", insurer: "台灣人壽", insurerType: "壽險", name: "台灣人壽新傷害醫療保險金日額附約－本人", contractType: "附約", format: "紙本保單", certified: false, status: "有效", maskedNo: "10****3170", groupKey: "10****3170", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "一年期定期", tags: ["意外住院日額", "一年期附約"], note: "附加於台灣人壽傷害主約（10****3170）下之傷害醫療日額附約，因意外事故住院或符合條款約定之骨折未住院等情形時，按日額定額給付。" },
+      { id: 12, category: "傷害保險", insurer: "台灣人壽", insurerType: "壽險", name: "台灣人壽龍好意實支實付型傷害醫療保險附約", contractType: "附約", format: "紙本保單", certified: false, status: "有效", maskedNo: "10****3170", groupKey: "10****3170", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "一年期定期", tags: ["意外醫療實支實付", "一年期附約"], note: "附加於台灣人壽傷害主約（10****3170）下之實支實付型傷害醫療附約，針對意外門診與住院之健保不給付自費醫療費用，在限額內憑收據核實給付。" },
+      { id: 13, category: "傷害保險", insurer: "富邦產物", insurerType: "產險", name: "新十全大補增安心版(112.03)計畫A方案一", contractType: "主約", format: "電子保單", certified: true, status: "有效", maskedNo: "06****1877", groupKey: "富邦產物新十全大補", policyholder: "吳O桂", policyholderGroup: "非本人（吳O桂）", insured: "賴O弘", termType: "一年期定期", tags: ["產險綜合意外專案", "最新有效年度", "電子已存證"], note: "富邦產物一年期個人傷害綜合專案（計畫A方案一），整合意外身故失能、特定事故加倍與意外醫療等保障；為目前最新一年度之有效續保保單。" },
+      { id: 14, category: "傷害保險", insurer: "富邦產物", insurerType: "產險", name: "新十全大補增安心版(112.03)計畫A方案一", contractType: "主約", format: "電子保單", certified: true, status: "失效", maskedNo: "06****0179", groupKey: "富邦產物新十全大補", policyholder: "吳O桂", policyholderGroup: "非本人（吳O桂）", insured: "賴O弘", termType: "一年期定期", tags: ["歷史續保紀錄", "前年度保單"], note: "同款富邦產物一年期意外專案之前一年度保單，已由最新年度保單（06****1877）接續。" },
+      { id: 15, category: "傷害保險", insurer: "富邦產物", insurerType: "產險", name: "新十全大補增安心版(112.03)計畫A方案一", contractType: "主約", format: "電子保單", certified: true, status: "失效", maskedNo: "CH****0684", groupKey: "富邦產物新十全大補", policyholder: "吳O桂", policyholderGroup: "非本人（吳O桂）", insured: "賴O弘", termType: "一年期定期", tags: ["歷史續保紀錄", "更早年度保單"], note: "同款富邦產物一年期意外專案之更早年度保單；依保險存摺規定保留會員公司上傳日起兩年內之失效紀錄。" }
+    ];
+
+    const CATEGORY_META = {
+      "人壽保險": { cls: "cat-life", badgeCls: "badge-cat-life", color: "#D99B26", desc: "終身型主約（身故／失能保障與利變架構）" },
+      "健康保險": { cls: "cat-health", badgeCls: "badge-cat-health", color: "#1D88B8", desc: "終身型主約（防癌、醫療日額與長期照顧）" },
+      "傷害保險": { cls: "cat-accident", badgeCls: "badge-cat-accident", color: "#D96B43", desc: "一年期定期主約、附約與產險意外專案" }
+    };
+
+    const INSURER_ORDER = ["台灣人壽", "南山人壽", "富邦人壽", "友邦人壽", "宏泰人壽", "遠雄人壽", "元大人壽", "富邦產物"];
+    const POLICYHOLDER_ORDER = ["本人（賴O弘）", "非本人（吳OOOOOOO）", "非本人（吳O桂）"];
+
+    const state = {
+      groupBy: "category",
+      statusFilter: "有效",
+      query: "",
+      viewMode: "cards"
+    };
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function initCharts() {
+      const activePolicies = POLICIES.filter(p => p.status === "有效");
+      const cats = ["人壽保險", "健康保險", "傷害保險"];
+      const catCounts = cats.map(c => activePolicies.filter(p => p.category === c).length);
+      const catColors = cats.map(c => CATEGORY_META[c].color);
+
+      // Legend list
+      const legendEl = document.getElementById("categoryLegend");
+      legendEl.innerHTML = cats.map((c, idx) => {
+        const pct = ((catCounts[idx] / activePolicies.length) * 100).toFixed(1);
+        return `
+          <div class="legend-item">
+            <div class="legend-left">
+              <span class="legend-dot" style="background:${catColors[idx]}"></span>
+              <span>${c}</span>
+            </div>
+            <div class="legend-right">
+              ${catCounts[idx]} 筆
+              <span>${pct}%</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      if (typeof Chart === "undefined") {
+        document.getElementById("categoryChart").parentElement.innerHTML = "<p style='text-align:center;color:#6B5347;font-size:12px;'>圖表套件載入中，請確認網路連線</p>";
+        document.getElementById("insurerChart").parentElement.innerHTML = "<p style='text-align:center;color:#6B5347;font-size:12px;'>圖表套件載入中，請確認網路連線</p>";
+        return;
+      }
+
+      Chart.defaults.font.family = "'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif";
+      Chart.defaults.color = "#3E2115";
+
+      new Chart(document.getElementById("categoryChart"), {
+        type: "doughnut",
+        data: {
+          labels: cats,
+          datasets: [{
+            data: catCounts,
+            backgroundColor: catColors,
+            borderColor: "#FFFFFF",
+            borderWidth: 3,
+            hoverOffset: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: "66%",
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: (ctx) => {
+                  const pct = ((ctx.raw / activePolicies.length) * 100).toFixed(1);
+                  return ` ${ctx.label}：${ctx.raw} 筆（${pct}%）`;
+                }
+              }
+            }
+          }
+        }
+      });
+
+      const insurerLabels = [...INSURER_ORDER];
+      const insurerCounts = insurerLabels.map(name => activePolicies.filter(p => p.insurer === name).length);
+      const insurerColors = insurerLabels.map(name => {
+        if (name === "台灣人壽" || name === "富邦產物") return "#D96B43";
+        if (name === "南山人壽" || name === "元大人壽") return "#1D88B8";
+        return "#D99B26";
+      });
+
+      new Chart(document.getElementById("insurerChart"), {
+        type: "bar",
+        data: {
+          labels: insurerLabels,
+          datasets: [{
+            label: "有效保單筆數",
+            data: insurerCounts,
+            backgroundColor: insurerColors,
+            borderRadius: 6,
+            borderSkipped: false,
+            barPercentage: 0.68
+          }]
+        },
+        options: {
+          indexAxis: "y",
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: (ctx) => ` 有效保單：${ctx.raw} 筆`
+              }
+            }
+          },
+          scales: {
+            x: {
+              beginAtZero: true,
+              suggestedMax: 5,
+              ticks: { stepSize: 1, precision: 0, color: "#6B5347", font: { size: 11 } },
+              grid: { color: "#EFE6D8" }
+            },
+            y: {
+              ticks: { color: "#3E2115", font: { size: 12, weight: "600" } },
+              grid: { display: false }
+            }
+          }
+        }
+      });
+    }
+
+    function getFilteredPolicies() {
+      const q = state.query.trim().toLowerCase();
+      return POLICIES.filter(p => {
+        if (state.statusFilter === "有效" && p.status !== "有效") return false;
+        if (state.statusFilter === "失效" && p.status !== "失效") return false;
+        if (!q) return true;
+        const haystack = [
+          p.category,
+          p.insurer,
+          p.insurerType,
+          p.name,
+          p.contractType,
+          p.format,
+          p.status,
+          p.maskedNo,
+          p.groupKey,
+          p.policyholder,
+          p.termType,
+          ...p.tags,
+          p.note
+        ].join(" ").toLowerCase();
+        return haystack.includes(q);
+      });
+    }
+
+    function renderCard(p) {
+      const meta = CATEGORY_META[p.category];
+      const isInactive = p.status === "失效";
+      const contractBadge = p.contractType === "主約"
+        ? `<span class="badge badge-main">主約</span>`
+        : `<span class="badge badge-rider">附約</span>`;
+      const formatLabel = p.certified ? `${p.format}・已存證` : p.format;
+      const statusBadge = isInactive
+        ? `<span class="badge badge-status-inactive">失效</span>`
+        : `<span class="badge badge-status-active">● 有效</span>`;
+
+      const tagsHtml = p.tags.map(t => `<span class="feature-tag">${escapeHtml(t)}</span>`).join("");
+
+      return `
+        <article class="policy-card ${isInactive ? "is-inactive" : ""}">
+          <div class="card-ribbon ${meta.cls}" aria-hidden="true"></div>
+          <div class="card-body">
+            <div class="card-badges">
+              <div class="badge-cluster">
+                ${contractBadge}
+                <span class="badge ${meta.badgeCls}">${escapeHtml(p.category)}</span>
+                <span class="badge badge-format">${escapeHtml(formatLabel)}</span>
+              </div>
+              ${statusBadge}
+            </div>
+
+            <div class="card-insurer-line">
+              <span class="insurer-name">
+                ${escapeHtml(p.insurer)}
+                <span class="insurer-type-tag">${escapeHtml(p.insurerType)}</span>
+              </span>
+              <span class="policy-no" title="隱碼保單號碼">${escapeHtml(p.maskedNo)}</span>
+            </div>
+
+            <h4 class="policy-name">${escapeHtml(p.name)}</h4>
+
+            <div class="meta-grid">
+              <div>
+                <span class="meta-cell-label">要保人</span>
+                <span class="meta-cell-value">${escapeHtml(p.policyholder)}</span>
+              </div>
+              <div>
+                <span class="meta-cell-label">被保險人</span>
+                <span class="meta-cell-value">${escapeHtml(p.insured)}</span>
+              </div>
+              <div>
+                <span class="meta-cell-label">期間性質</span>
+                <span class="meta-cell-value">${escapeHtml(p.termType)}</span>
+              </div>
+            </div>
+
+            <div class="tags-row">${tagsHtml}</div>
+            <p class="policy-note">${escapeHtml(p.note)}</p>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderInsurerItems(items) {
+      // Group by groupKey to display bundled main+rider or renewal sequences cleanly
+      const subMap = new Map();
+      items.forEach(p => {
+        if (!subMap.has(p.groupKey)) subMap.set(p.groupKey, []);
+        subMap.get(p.groupKey).push(p);
+      });
+
+      const chunks = [];
+      subMap.forEach((groupItems, gKey) => {
+        if (groupItems.length === 1) {
+          chunks.push(renderCard(groupItems[0]));
+        } else if (gKey === "10****3170") {
+          const mains = groupItems.filter(i => i.contractType === "主約");
+          const riders = groupItems.filter(i => i.contractType === "附約");
+          chunks.push(`
+            <div class="subgroup-box">
+              <div class="subgroup-header">
+                <span>同保單號主附約群組：${escapeHtml(gKey)}</span>
+                <span class="subgroup-badge">主約 ${mains.length} 筆 ＋ 附約 ${riders.length} 筆</span>
+              </div>
+              ${mains.map(renderCard).join("")}
+              ${riders.length ? `<div class="subgroup-riders">${riders.map(renderCard).join("")}</div>` : ""}
+            </div>
+          `);
+        } else if (gKey === "L1****5934") {
+          chunks.push(`
+            <div class="subgroup-box">
+              <div class="subgroup-header">
+                <span>同組保單號系列：${escapeHtml(gKey)}（-01 / -02）</span>
+                <span class="subgroup-badge">同要保人雙主約・共 ${groupItems.length} 筆</span>
+              </div>
+              <div class="subgroup-peers">${groupItems.map(renderCard).join("")}</div>
+            </div>
+          `);
+        } else if (gKey === "富邦產物新十全大補") {
+          const sorted = [...groupItems].sort((a, b) => a.id - b.id);
+          const activeCnt = sorted.filter(i => i.status === "有效").length;
+          const inactiveCnt = sorted.filter(i => i.status === "失效").length;
+          chunks.push(`
+            <div class="subgroup-box">
+              <div class="subgroup-header">
+                <span>連續續保軌跡：新十全大補增安心版（最新有效 → 前年度）</span>
+                <span class="subgroup-badge">有效 ${activeCnt} 筆・歷史失效 ${inactiveCnt} 筆</span>
+              </div>
+              <div class="subgroup-peers">${sorted.map(renderCard).join("")}</div>
+            </div>
+          `);
+        } else {
+          chunks.push(...groupItems.map(renderCard));
+        }
+      });
+
+      return `<div class="cards-grid">${chunks.join("")}</div>`;
+    }
+
+    function renderTable(items) {
+      const rows = items.map(p => {
+        const meta = CATEGORY_META[p.category];
+        const isInactive = p.status === "失效";
+        const statusText = isInactive
+          ? `<span class="badge badge-status-inactive">失效</span>`
+          : `<span class="badge badge-status-active">● 有效</span>`;
+        const formatText = p.certified ? `${p.format}（已存證）` : p.format;
+        return `
+          <tr class="${isInactive ? "row-inactive" : ""}">
+            <td>${statusText}</td>
+            <td><span class="badge ${meta.badgeCls}">${escapeHtml(p.category)}</span></td>
+            <td><strong>${escapeHtml(p.insurer)}</strong><span class="table-note-small">${escapeHtml(p.insurerType)}</span></td>
+            <td>
+              <strong>${escapeHtml(p.name)}</strong>
+              <span class="table-note-small">${escapeHtml(p.note)}</span>
+            </td>
+            <td style="white-space:nowrap;">${escapeHtml(p.contractType)}<span class="table-note-small">${escapeHtml(p.termType)}</span></td>
+            <td><span class="policy-no">${escapeHtml(p.maskedNo)}</span></td>
+            <td style="white-space:nowrap;">${escapeHtml(p.policyholder)}<span class="table-note-small">被保：${escapeHtml(p.insured)}</span></td>
+            <td style="white-space:nowrap;">${escapeHtml(formatText)}</td>
+          </tr>
+        `;
+      }).join("");
+
+      return `
+        <div class="table-wrap">
+          <table class="policy-table">
+            <thead>
+              <tr>
+                <th>狀態</th>
+                <th>險種大類</th>
+                <th>保險公司</th>
+                <th>商品全稱與性質註解</th>
+                <th>主附約 / 性質</th>
+                <th>隱碼保單號</th>
+                <th>要保人 / 被保險人</th>
+                <th>保單形式</th>
+              </tr>
+            </thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function groupPolicies(items) {
+      const groups = [];
+      if (state.groupBy === "category") {
+        ["人壽保險", "健康保險", "傷害保險"].forEach(cat => {
+          const list = items.filter(p => p.category === cat);
+          if (list.length) {
+            groups.push({
+              key: cat,
+              title: cat,
+              sub: CATEGORY_META[cat].desc,
+              headerCls: CATEGORY_META[cat].cls,
+              items: list
+            });
+          }
+        });
+      } else if (state.groupBy === "insurer") {
+        INSURER_ORDER.forEach(ins => {
+          const list = items.filter(p => p.insurer === ins);
+          if (list.length) {
+            const typeLabel = list[0].insurerType;
+            const cats = [...new Set(list.map(p => p.category))].join("・");
+            groups.push({
+              key: ins,
+              title: ins,
+              sub: `${typeLabel}公司｜${cats}`,
+              headerCls: list[0].category === "傷害保險" ? "cat-accident" : list[0].category === "健康保險" ? "cat-health" : "cat-life",
+              items: list
+            });
+          }
+        });
+      } else {
+        POLICYHOLDER_ORDER.forEach(ph => {
+          const list = items.filter(p => p.policyholderGroup === ph);
+          if (list.length) {
+            const subText = ph.startsWith("本人")
+              ? "要保人與被保險人同一人（皆為賴O弘）"
+              : "要保人與被保險人不同人（被保險人為賴O弘）";
+            groups.push({
+              key: ph,
+              title: `要保人：${ph}`,
+              sub: subText,
+              headerCls: ph.startsWith("本人") ? "cat-life" : "cat-accident",
+              items: list
+            });
+          }
+        });
+      }
+      return groups;
+    }
+
+    function renderPolicies() {
+      const filtered = getFilteredPolicies();
+      const countEl = document.getElementById("resultCount");
+      countEl.innerHTML = `目前顯示 <strong>${filtered.length}</strong> 筆保單`;
+
+      const container = document.getElementById("policyContainer");
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <p>找不到符合目前篩選條件的保單紀錄</p>
+            <button type="button" class="btn-reset" onclick="resetFilters()">重設篩選條件</button>
+          </div>
+        `;
+        return;
+      }
+
+      const groups = groupPolicies(filtered);
+      container.innerHTML = groups.map(g => {
+        const activeN = g.items.filter(p => p.status === "有效").length;
+        const inactiveN = g.items.filter(p => p.status === "失效").length;
+        const badgeText = inactiveN > 0
+          ? `共 ${g.items.length} 筆（有效 ${activeN}・失效 ${inactiveN}）`
+          : `${g.items.length} 筆有效`;
+
+        const bodyHtml = state.viewMode === "table"
+          ? renderTable(g.items)
+          : state.groupBy === "insurer"
+            ? renderInsurerItems(g.items)
+            : `<div class="cards-grid">${g.items.map(renderCard).join("")}</div>`;
+
+        return `
+          <div class="policy-group">
+            <div class="group-header ${g.headerCls}">
+              <div class="group-title-wrap">
+                <h3 class="group-title">${escapeHtml(g.title)}</h3>
+                <span class="group-sub">${escapeHtml(g.sub)}</span>
+              </div>
+              <span class="group-count-badge">${badgeText}</span>
+            </div>
+            ${bodyHtml}
+          </div>
+        `;
+      }).join("");
+    }
+
+    function resetFilters() {
+      state.statusFilter = "有效";
+      state.query = "";
+      document.getElementById("searchInput").value = "";
+      document.getElementById("searchClear").classList.remove("visible");
+      document.querySelectorAll(".pill-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.status === "有效");
+      });
+      renderPolicies();
+    }
+
+    function bindControls() {
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.groupBy = btn.dataset.group;
+          document.querySelectorAll(".tab-btn").forEach(b => {
+            const active = b === btn;
+            b.classList.toggle("active", active);
+            b.setAttribute("aria-selected", String(active));
+          });
+          renderPolicies();
+        });
+      });
+
+      document.querySelectorAll(".pill-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.statusFilter = btn.dataset.status;
+          document.querySelectorAll(".pill-btn").forEach(b => {
+            b.classList.toggle("active", b === btn);
+          });
+          renderPolicies();
+        });
+      });
+
+      const searchInput = document.getElementById("searchInput");
+      const searchClear = document.getElementById("searchClear");
+      searchInput.addEventListener("input", () => {
+        state.query = searchInput.value;
+        searchClear.classList.toggle("visible", state.query.length > 0);
+        renderPolicies();
+      });
+      searchClear.addEventListener("click", () => {
+        state.query = "";
+        searchInput.value = "";
+        searchClear.classList.remove("visible");
+        searchInput.focus();
+        renderPolicies();
+      });
+
+      document.querySelectorAll(".density-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.viewMode = btn.dataset.view;
+          document.querySelectorAll(".density-btn").forEach(b => {
+            b.classList.toggle("active", b === btn);
+          });
+          renderPolicies();
+        });
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      initCharts();
+      bindControls();
+      renderPolicies();
+    });
+  </script>
+</body>
+</html>
