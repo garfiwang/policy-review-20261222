@@ -1,0 +1,1632 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>各保單理賠範圍與保障內容詳解｜賴先生｜問大師家族辦公室</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cream: #F9F5F0;
+      --cream-dark: #F1EAE0;
+      --card-bg: #FFFFFF;
+      --deepbrown: #3E2115;
+      --warmbrown: #8C5E3C;
+      --gold: #C5A059;
+      --gold-light: #F7EFE0;
+      --gold-dark: #A57F39;
+      --text-muted: #6B5347;
+      --border: #E5D9C8;
+      --border-soft: #EFE6D8;
+
+      --life-color: #D99B26;
+      --life-bg: #FEF7E6;
+      --life-border: #F2D794;
+      --health-color: #1D88B8;
+      --health-bg: #EDF7FC;
+      --health-border: #B3DCEB;
+      --accident-color: #D96B43;
+      --accident-bg: #FDF1EC;
+      --accident-border: #F0C4B4;
+      --inactive-color: #7A726D;
+      --inactive-bg: #F2EFEA;
+      --inactive-border: #D9D2CB;
+
+      --shadow-sm: 0 2px 8px rgba(62, 33, 21, 0.05);
+      --shadow-md: 0 6px 20px rgba(62, 33, 21, 0.08);
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+      background-color: var(--cream);
+      color: var(--deepbrown);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    .font-serif {
+      font-family: 'Noto Serif TC', 'Noto Sans TC', serif;
+    }
+
+    /* ===== Top Accent, Header & Page Nav ===== */
+    .top-gold-bar {
+      height: 5px;
+      background: linear-gradient(90deg, var(--deepbrown) 0%, var(--gold) 35%, #E0C280 65%, var(--warmbrown) 100%);
+    }
+
+    .site-header {
+      background: linear-gradient(135deg, #FFFFFF 0%, #FBF7F1 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 20px 20px;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--warmbrown);
+      margin-bottom: 8px;
+    }
+
+    .privacy-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--gold-light);
+      color: var(--deepbrown);
+      border: 1px solid rgba(197, 160, 89, 0.45);
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .site-title {
+      margin: 0 0 8px;
+      font-size: clamp(23px, 3.4vw, 32px);
+      font-weight: 900;
+      line-height: 1.25;
+      color: var(--deepbrown);
+      letter-spacing: 0.02em;
+    }
+
+    .site-subtitle {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 12px;
+    }
+
+    .subtitle-sep {
+      color: var(--border);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+      margin-top: 4px;
+    }
+
+    .btn-print {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--deepbrown);
+      color: #FFFFFF;
+      border: 1px solid var(--deepbrown);
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-print:hover {
+      background: #532D1E;
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-print svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    /* Multi-Page Navigation Strip */
+    .page-nav-wrap {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .page-nav {
+      display: inline-flex;
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .page-nav-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: 9px;
+      color: var(--text-muted);
+      transition: all 0.18s;
+      white-space: nowrap;
+    }
+
+    .page-nav-link:hover {
+      color: var(--deepbrown);
+      background: rgba(197, 160, 89, 0.14);
+    }
+
+    .page-nav-link.active {
+      background: var(--deepbrown);
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(62, 33, 21, 0.2);
+    }
+
+    .page-nav-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* ===== Main ===== */
+    main {
+      padding: 24px 20px 48px;
+    }
+
+    .section {
+      margin-bottom: 24px;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      border-left: 4px solid var(--gold);
+      padding-left: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--deepbrown);
+    }
+
+    .section-heading span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* ===== Risk Scope Quick Matrix ===== */
+    .scope-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .scope-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .scope-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .scope-card-title {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--deepbrown);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .scope-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .scope-count {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--warmbrown);
+      background: var(--gold-light);
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .scope-desc {
+      margin: 0;
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .scope-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .scope-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      text-decoration: none;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--deepbrown);
+      background: #FCF9F5;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 3px 8px;
+      transition: all 0.16s;
+    }
+
+    .scope-chip:hover {
+      background: var(--gold-light);
+      border-color: var(--gold);
+      transform: translateY(-1px);
+    }
+
+    .scope-chip .chip-num {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--warmbrown);
+    }
+
+    /* ===== Sticky Controls ===== */
+    .controls-sticky {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(249, 245, 240, 0.96);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      padding: 12px 0;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .controls-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .controls-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .filter-pills {
+      display: inline-flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .pill-btn {
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s;
+      white-space: nowrap;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--gold);
+      color: var(--deepbrown);
+    }
+
+    .pill-btn.active {
+      background: var(--deepbrown);
+      border-color: var(--deepbrown);
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 220px;
+      max-width: 460px;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--warmbrown);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 8px 34px 8px 36px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #FCF9F5;
+      color: var(--deepbrown);
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
+      transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+    }
+
+    .search-input:focus {
+      border-color: var(--gold);
+      background: #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(197, 160, 89, 0.18);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: var(--cream-dark);
+      color: var(--deepbrown);
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      font-size: 13px;
+      line-height: 1;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .search-clear.visible {
+      display: flex;
+    }
+
+    .result-count {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .result-count strong {
+      color: var(--deepbrown);
+      font-weight: 800;
+    }
+
+    /* ===== Detailed Policy Coverage Cards ===== */
+    #coverageList {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      min-width: 0;
+    }
+
+    .detail-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      box-shadow: var(--shadow-sm);
+      scroll-margin-top: 136px;
+      transition: box-shadow 0.2s;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .detail-card:target {
+      box-shadow: 0 0 0 3px rgba(197, 160, 89, 0.45), var(--shadow-md);
+    }
+
+    .detail-ribbon {
+      width: 9px;
+      flex-shrink: 0;
+    }
+
+    .detail-ribbon.cat-life { background: var(--life-color); }
+    .detail-ribbon.cat-health { background: var(--health-color); }
+    .detail-ribbon.cat-accident { background: var(--accident-color); }
+
+    .detail-body {
+      padding: 20px 22px;
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .detail-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .detail-id-title {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .badge-cluster {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .num-pill {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--deepbrown);
+      background: var(--gold-light);
+      border: 1px solid rgba(197, 160, 89, 0.5);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      line-height: 1.4;
+      white-space: nowrap;
+    }
+
+    .badge-main { background: var(--deepbrown); color: #FFFFFF; }
+    .badge-rider { background: #F4EAE0; color: var(--warmbrown); border: 1px solid #DECBB8; }
+    .badge-cat-life { background: var(--life-bg); color: #8C5F0B; border: 1px solid var(--life-border); }
+    .badge-cat-health { background: var(--health-bg); color: #135E80; border: 1px solid var(--health-border); }
+    .badge-cat-accident { background: var(--accident-bg); color: #9A4121; border: 1px solid var(--accident-border); }
+    .badge-format { background: #F7F3EE; color: var(--text-muted); border: 1px solid var(--border); font-weight: 600; }
+
+    .detail-name {
+      margin: 0;
+      font-size: clamp(17px, 2.2vw, 20px);
+      font-weight: 900;
+      color: var(--deepbrown);
+      line-height: 1.35;
+    }
+
+    .detail-meta-inline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .detail-meta-inline strong {
+      color: var(--deepbrown);
+    }
+
+    .policy-no {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--deepbrown);
+      background: var(--cream);
+      border: 1px solid var(--border);
+      padding: 1px 7px;
+      border-radius: 5px;
+    }
+
+    .scope-tags-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .scope-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--deepbrown);
+      background: var(--gold-light);
+      border: 1px solid rgba(197, 160, 89, 0.42);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .detail-summary {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--deepbrown);
+      background: #FCF9F5;
+      border-left: 3px solid var(--gold);
+      padding: 10px 14px;
+      border-radius: 0 8px 8px 0;
+    }
+
+    /* Two-column breakdown inside card */
+    .detail-columns {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 14px;
+    }
+
+    .detail-box {
+      background: #FFFFFF;
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .detail-box.box-caution {
+      background: #FAF6F0;
+      border-color: var(--border);
+    }
+
+    .detail-box-title {
+      margin: 0 0 10px;
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--deepbrown);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .benefit-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .benefit-item {
+      font-size: 13px;
+      line-height: 1.55;
+      padding-left: 14px;
+      position: relative;
+      color: var(--text-muted);
+    }
+
+    .benefit-item::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .benefit-item strong {
+      color: var(--deepbrown);
+      font-weight: 700;
+    }
+
+    .caution-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .caution-item {
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--text-muted);
+      padding-left: 14px;
+      position: relative;
+    }
+
+    .caution-item::before {
+      content: '•';
+      position: absolute;
+      left: 2px;
+      top: 0;
+      color: var(--warmbrown);
+      font-weight: 900;
+    }
+
+    .caution-item strong {
+      color: var(--deepbrown);
+    }
+
+    .renewal-note {
+      font-size: 12px;
+      color: var(--warmbrown);
+      background: #FDF7EC;
+      border: 1px dashed var(--gold);
+      border-radius: 8px;
+      padding: 8px 12px;
+    }
+
+    /* Empty state */
+    .empty-state {
+      background: var(--card-bg);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius-lg);
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .empty-state p {
+      margin: 0 0 14px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--deepbrown);
+    }
+
+    .btn-reset {
+      background: var(--gold-light);
+      color: var(--deepbrown);
+      border: 1px solid var(--gold);
+      border-radius: 8px;
+      padding: 8px 16px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Disclaimer & Footer */
+    .disclaimer-box {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--warmbrown);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      margin-top: 28px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    .disclaimer-box h3 {
+      margin: 0 0 6px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--deepbrown);
+    }
+
+    .disclaimer-box ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .disclaimer-box li + li {
+      margin-top: 3px;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border);
+      background: #F4EDE2;
+      padding: 20px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .site-footer strong {
+      color: var(--deepbrown);
+      font-weight: 800;
+      letter-spacing: 0.05em;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 980px) {
+      .scope-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .detail-columns {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .site-header {
+        padding: 18px 14px 16px;
+      }
+      main {
+        padding: 18px 14px 36px;
+      }
+      .scope-grid {
+        grid-template-columns: 1fr;
+      }
+      .controls-sticky {
+        position: static;
+      }
+      .detail-body {
+        padding: 16px 14px;
+      }
+      .site-subtitle {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+        font-size: 13px;
+      }
+      .subtitle-sep {
+        display: none;
+      }
+      .page-nav {
+        width: 100%;
+      }
+      .page-nav-link {
+        flex: 1;
+        justify-content: center;
+        padding: 8px 10px;
+        font-size: 12.5px;
+      }
+    }
+
+    /* ===== Print / PDF ===== */
+    @media print {
+      @page {
+        size: A4;
+        margin: 12mm;
+      }
+      body {
+        background: #FFFFFF !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        font-size: 11px;
+      }
+      .header-actions,
+      .page-nav-wrap,
+      .controls-sticky {
+        display: none !important;
+      }
+      .site-header {
+        padding: 10px 0 12px;
+        background: #FFFFFF !important;
+        border-bottom: 2px solid var(--gold);
+      }
+      main {
+        padding: 12px 0 10px;
+      }
+      .scope-grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 8px;
+      }
+      .detail-columns {
+        grid-template-columns: 1.4fr 1fr !important;
+        gap: 10px;
+      }
+      .scope-card,
+      .detail-card,
+      .disclaimer-box {
+        box-shadow: none !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .site-footer {
+        background: #FFFFFF !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-gold-bar"></div>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <div>
+          <div class="brand-eyebrow">
+            <span>保險存摺整理報告</span>
+            <span class="privacy-badge">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              已去識別化處理
+            </span>
+          </div>
+          <h1 class="site-title font-serif">賴先生｜各保單理賠範圍與保障內容詳解</h1>
+          <p class="site-subtitle">
+            <span>逐張拆解 13 項有效商品之理賠範圍、給付項目與條款重點</span>
+            <span class="subtitle-sep" aria-hidden="true">｜</span>
+            <span>整理日期：2026/12/23</span>
+            <span class="subtitle-sep" aria-hidden="true">｜</span>
+            <span>客觀條款機制彙整</span>
+          </p>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="btn-print" onclick="window.print()">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            列印／另存 PDF
+          </button>
+        </div>
+      </div>
+
+      <nav class="page-nav-wrap" aria-label="頁面切換導覽">
+        <div class="page-nav">
+          <a href="index.html" class="page-nav-link">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            保單總覽與分類分析
+          </a>
+          <a href="coverage.html" class="page-nav-link active" aria-current="page">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            各保單理賠範圍與保障內容
+          </a>
+        </div>
+        <span class="page-nav-hint">點選下方任一情境標籤可快速跳轉至對應保單詳解</span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <!-- Section 1: Risk Scenario Quick Index -->
+      <section class="section" aria-label="理賠情境對照速查">
+        <div class="section-heading">
+          <h2>理賠情境 × 保單快速對照</h2>
+          <span>客觀整理現有 13 項有效商品各自涵蓋之主要理賠範圍（點擊編號直達詳解）</span>
+        </div>
+        <div class="scope-grid" id="scopeMatrix"></div>
+      </section>
+
+      <!-- Section 2: Filter & Search -->
+      <section class="section" aria-label="逐張保單保障內容詳解">
+        <div class="section-heading">
+          <h2>13 項有效保單逐張保障詳解</h2>
+          <span>依商品條款拆解給付項目、啟動條件、等待期與注意事項（歷史 2 筆失效同款續保併註於第 13 項）</span>
+        </div>
+
+        <div class="controls-sticky">
+          <div class="controls-box">
+            <div class="controls-row">
+              <div class="filter-pills" role="group" aria-label="險種大類篩選">
+                <button type="button" class="pill-btn active" data-cat="全部">全部商品 (13)</button>
+                <button type="button" class="pill-btn" data-cat="人壽保險">人壽保險 (5)</button>
+                <button type="button" class="pill-btn" data-cat="健康保險">健康保險 (3)</button>
+                <button type="button" class="pill-btn" data-cat="傷害保險">傷害保險 (5)</button>
+              </div>
+              <div class="result-count" id="resultCount">目前顯示 <strong>13</strong> 項保單詳解</div>
+            </div>
+            <div class="controls-row">
+              <div class="search-wrap">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input type="text" id="searchInput" class="search-input" placeholder="搜尋理賠項目或關鍵字（如：骨折、實支實付、燒燙傷、長照、癌症、豁免、等待期）..." aria-label="搜尋理賠範圍與保障內容" />
+                <button type="button" id="searchClear" class="search-clear" title="清除搜尋" aria-label="清除搜尋">×</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="coverageList" aria-live="polite"></div>
+      </section>
+
+      <!-- Disclaimer -->
+      <aside class="disclaimer-box" aria-label="備註與資料說明">
+        <h3>備註與條款查核說明</h3>
+        <ul>
+          <li>本頁所列之理賠範圍、給付項目與條款機制係依據各保險公司公開商品說明與常見核定版本條款彙整，提供保戶快速理解各保單功能之用。</li>
+          <li>由於「保險存摺」截圖清單並未載明個別保單之<strong>投保年度、商品文號版次、投保保額、單位數及個別批註事項</strong>，因此除「富邦產物新十全大補增安心版計畫A方案一」為固定專案額度參考外，其餘商品均以給付機制與倍數／比例架構說明。</li>
+          <li>實際申請理賠時之給付金額、失能／手術等級表認定標準、等待期計算與除外責任，<strong>概以保戶持有之各公司正式保單條款正本為準</strong>。</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <strong>問大師家族辦公室</strong>｜整理日期 2026-12-23｜各保單理賠範圍與保障內容詳解
+    </div>
+  </footer>
+
+  <script>
+    const COVERAGE_DETAILS = [
+      {
+        id: 1,
+        code: "01",
+        category: "人壽保險",
+        insurer: "友邦人壽",
+        insurerType: "壽險",
+        name: "友邦人壽滿扶保利率變動型終身保險",
+        contractType: "主約",
+        format: "電子保單・已存證",
+        maskedNo: "K0****1118",
+        policyholder: "賴O弘",
+        insured: "賴O弘",
+        termType: "終身型（利率變動）",
+        scopeTags: ["身故／祝壽壽險", "特定意外身故增額", "疾病／意外 1–6 級失能年扶助", "意外 1–11 級失能一次金", "60 歲後老年醫材補助", "1–6 級失能豁免保費"],
+        summary: "結合「利率變動型終身壽險」、「失能扶助照護」與「老年醫材補助」之複合式終身主約，可透過宣告利率增值回饋機制調整總保額。",
+        benefits: [
+          { title: "身故保險金／喪葬費用保險金", detail: "契約有效期間內身故，按「總保險金額」與「總保單價值準備金」較大者給付（可約定分期定期給付）；生存至保險年齡 111 歲給付祝壽保險金。" },
+          { title: "特定意外身故增額給付", detail: "騎乘機車或自行車意外致死額外給付 1 倍總保額；天災、大眾運輸、公共場所火災或海外停留期間意外致死額外給付 2 倍總保額。" },
+          { title: "失能扶助保險金（疾病或意外 1–6 級）", detail: "因疾病或意外致成第 1～6 級失能，每年給付「診斷確定當時之總保險金額 × 18%」，最高給付 20 年（20 次為限）。" },
+          { title: "意外失能一次金（限意外 1–11 級）", detail: "因意外傷害事故致成第 1～11 級失能，依失能等級比例（100%～5%）按診斷當時之總保險金額給付一次金。" },
+          { title: "老年醫材購置補助保險金", detail: "繳費期滿且達 60 歲保單週年日起，接受心導管併血管支架、人工髖／膝關節置換或人工水晶體植入術，按總保額 1% 給付補助（各項有次數上限）。" },
+          { title: "豁免續期保險費", detail: "繳費期間內因疾病或意外致成第 1～6 級失能，自診斷確定日起豁免後續各期保費，保障持續有效。" }
+        ],
+        cautions: [
+          { title: "疾病失能與意外失能差異", detail: "疾病所致失能僅啟動「1–6 級每年 18% 失能扶助金」與「豁免保費」，<strong>不含</strong>單筆失能一次金（一次金限意外 1–11 級）。" },
+          { title: "疾病等待期", detail: "針對疾病所致之失能與相關給付設有 <strong>30 日等待期</strong>；意外傷害無等待期。" },
+          { title: "利率變動機制", detail: "宣告利率非保證利率，當宣告利率高於預定利率時才產生增值回饋分享金（選擇購買增額繳清可同步墊高總保額）。" }
+        ]
+      },
+      {
+        id: 2,
+        code: "02",
+        category: "人壽保險",
+        insurer: "宏泰人壽",
+        insurerType: "壽險",
+        name: "宏泰人壽宏觀人生終身壽險(不分紅保單)",
+        contractType: "主約",
+        format: "紙本保單",
+        maskedNo: "11****2933",
+        policyholder: "賴O弘",
+        insured: "賴O弘",
+        termType: "終身型（不分紅）",
+        scopeTags: ["身故保障", "完全失能保障", "2–6 級失能豁免保費"],
+        summary: "傳統不分紅型終身壽險主約（保障至保險年齡 110 歲），提供終身身故與完全失能核心保障，並內建 2–6 級失能豁免保費。",
+        benefits: [
+          { title: "身故保險金／喪葬費用保險金", detail: "契約有效期間內因疾病或意外身故，按保險金額給付身故保險金（繳費期間內身故並按日數比例退還當期未到期保費）。" },
+          { title: "完全失能保險金", detail: "有效期間內因疾病或意外致成條款所列完全失能程度（原全殘廢），按保險金額給付完全失能保險金，契約即行終止（繳費期內併退未到期保費）。" },
+          { title: "二至六級失能豁免保費", detail: "繳費期間內因疾病或意外致成第 2～6 級失能程度之一，自次一期起豁免續期保險費，終身壽險契約持續有效。" }
+        ],
+        cautions: [
+          { title: "不分紅保單特性", detail: "本商品不參加保險公司紅利分配，無保單紅利給付項目。" },
+          { title: "解約金提醒", detail: "傳統終身壽險在繳費前期若辦理解約，解約金通常低於累積所繳保費；實際金額依保單解約金表為準。" },
+          { title: "理賠終止效力", detail: "給付身故保險金或完全失能保險金後，主契約效力即告終止。" }
+        ]
+      },
+      {
+        id: 3,
+        code: "03",
+        category: "人壽保險",
+        insurer: "富邦人壽",
+        insurerType: "壽險",
+        name: "富邦平準終身壽險",
+        contractType: "主約",
+        format: "紙本保單",
+        maskedNo: "L1****5934-01",
+        policyholder: "吳OOOOOOO",
+        insured: "賴O弘",
+        termType: "終身型（平準保額）",
+        scopeTags: ["身故保障", "完全失能保障", "祝壽保險金", "失能豁免保費"],
+        summary: "平準保額型傳統終身壽險主約，繳費期間保費固定、保障額度平準不變，提供身故、完全失能與高齡祝壽保障（要保人為吳OOOOOOO）。",
+        benefits: [
+          { title: "身故保險金／喪葬費用保險金", detail: "契約有效期間內身故，依投保年度對應之條款約定（多按保險金額、年繳保費總和或保單價值準備金依約定公式／較大者）給付身故保險金。" },
+          { title: "完全失能保險金（原全殘廢）", detail: "有效期間內因疾病或意外致成條款所列完全失能等級之一，按約定給付完全失能保險金，契約終止。" },
+          { title: "祝壽保險金", detail: "被保險人生存至條款約定之保險年齡上限（依投保年度條款多為 100 歲或 110 歲）時，給付祝壽保險金。" },
+          { title: "失能豁免保險費（依版本）", detail: "多數富邦平準終身壽險版本於繳費期間內致成 2–6 級失能時豁免後續保費（部分早年版本條款依原契約約定為準）。" }
+        ],
+        cautions: [
+          { title: "早年版本代數差異", detail: "富邦人壽（含早年合併安泰人壽）歷年有多代平準終身壽險，是否含分紅、老年提前給付或舊制殘廢表定義，需核對紙本保單封面商品代號與文號。" },
+          { title: "要保人與同組編號", detail: "本保單與同組保單號 <strong>L1****5934-02</strong> 皆由要保人「吳OOOOOOO」投保，保單變更、借款或解約權利歸屬要保人。" }
+        ]
+      },
+      {
+        id: 4,
+        code: "04",
+        category: "人壽保險",
+        insurer: "富邦人壽",
+        insurerType: "壽險",
+        name: "富邦終身壽險（丙型）",
+        contractType: "主約",
+        format: "紙本保單",
+        maskedNo: "L1****5934-02",
+        policyholder: "吳OOOOOOO",
+        insured: "賴O弘",
+        termType: "終身型（傳統丙型）",
+        scopeTags: ["身故保障", "完全失能保障", "丙型生存金機制（依舊條款）", "失能豁免保費"],
+        summary: "富邦早年傳統終身壽險（丙型）主約，除身故與完全失能保障外，早年「丙型」系列多結合定期生存保險金（還本）或特定階段給付設計（要保人為吳OOOOOOO）。",
+        benefits: [
+          { title: "身故保險金／喪葬費用保險金", detail: "契約有效期間內因疾病或意外身故，依保單條款約定給付身故保險金（早年部分版本附有「保費大於保額批註條款」，確保不低於應繳保費扣除已領生存金之餘額）。" },
+          { title: "完全失能（全殘廢）保險金", detail: "因疾病或意外致成條款附表所列完全失能（全殘廢）程度之一時，按約定給付，契約效力終止。" },
+          { title: "生存保險金（丙型常見設計）", detail: "富邦早年多數「丙型」終身壽險（如 W3K 系列）於約定年期（如每屆滿 2 年或繳費期滿後每年）仍生存時，按保額固定比例給付生存保險金。" },
+          { title: "豁免續期保費", detail: "於繳費期間內若符合條款約定之特定殘廢／失能等級（如早年條款之 2–3 級殘廢或 2–6 級失能），免繳後續保費且契約持續有效。" }
+        ],
+        cautions: [
+          { title: "停售早年商品核對重點", detail: "此類「丙型」商品多屬早期銷售並已停售之傳統主約，生存金給付頻率、比例與是否含分紅／批註條款，應以紙本保單正本為準。" },
+          { title: "要保人權益歸屬", detail: "本保單與 <strong>L1****5934-01</strong> 同為要保人「吳OOOOOOO」投保，若涉及生存金受益人或要保人變更，須依契約由要保人辦理。" }
+        ]
+      },
+      {
+        id: 5,
+        code: "05",
+        category: "人壽保險",
+        insurer: "遠雄人壽",
+        insurerType: "壽險",
+        name: "遠雄人壽雄安心終身保險(106)FX7",
+        contractType: "主約",
+        format: "紙本保單",
+        maskedNo: "10****0666",
+        policyholder: "賴O弘",
+        insured: "賴O弘",
+        termType: "終身型（106 年版 FX7）",
+        scopeTags: ["身故保障", "完全失能一次金", "失能安養扶助金", "失能豁免保費"],
+        summary: "民國 106 年版（代碼 FX7）不分紅終身主約，結合「身故／完全失能一次金」與「失能安養扶助金」雙重架構，並具失能豁免保費機制。",
+        benefits: [
+          { title: "身故保險金／喪葬費用保險金", detail: "契約有效期間內身故（滿 16 歲後），按保險金額給付身故保險金，契約終止。" },
+          { title: "完全失能保險金（原全殘廢）", detail: "有效期間內經醫院診斷確定致成條款所列完全失能程度之一，按保險金額給付一次金。" },
+          { title: "失能安養扶助保險金（原殘廢安養扶助）", detail: "經診斷確定符合條款規定之失能等級時，除一次金外，按約定期間（通常最高給付 20 年／20 次）定期給付安養扶助金，支應長期照護開銷。" },
+          { title: "豁免續期保險費", detail: "繳費期間內經診斷確定致成條款約定之失能等級時，免繳未到期之續期保險費，契約持續有效。" }
+        ],
+        cautions: [
+          { title: "不分紅設計", detail: "本商品為不分紅保單，無紅利分配項目。" },
+          { title: "請求權時效與條款核對", detail: "保險金請求權自得為請求之日起 2 年不行使而消滅；確切失能等級表與安養扶助金成數以 106 年版 FX7 正式保單條款為準。" }
+        ]
+      },
+      {
+        id: 6,
+        code: "06",
+        category: "健康保險",
+        insurer: "元大人壽",
+        insurerType: "壽險",
+        name: "元大人壽終身防癌健康保險",
+        contractType: "主約",
+        format: "紙本保單",
+        maskedNo: "HV****0012",
+        policyholder: "賴O弘",
+        insured: "賴O弘",
+        termType: "終身型（防癌健康險）",
+        scopeTags: ["初次罹癌（初期／輕度／重度）", "癌症住院與出院療養", "住院／門診癌症手術", "放療／化療／癌症門診", "骨髓移植與義乳義肢義齒重建", "重度癌症豁免保費"],
+        summary: "終身型癌症專屬醫療主約（常見代號 HC 系列），涵蓋初次罹癌一次金、住院、外科手術、放射線／化學治療與特定重建補助共 14 項療程給付。",
+        benefits: [
+          { title: "初次罹癌保險金（限領一次）", detail: "依每一投保單位基準：初次罹患「癌症（初期／輕度，如原位癌）」定額給付（常見為 1 萬元／單位）；初次罹患「癌症（重度）」定額給付（常見為 10 萬元／單位）。" },
+          { title: "癌症住院與出院療養日額", detail: "因癌症必須住院治療者，按實際住院日數給付住院治療保險金（常見 1,500 元／日／單位）及出院療養保險金（常見 500 元／日／單位）。" },
+          { title: "癌症住院／門診外科手術保險金", detail: "因癌症住院或於門診接受外科手術治療，按投保單位與條款約定金額定額給付。" },
+          { title: "放射線治療、化學治療與門診醫療", detail: "接受放射線治療或化學治療依實際治療日數／次數定額給付（常見 1,500 元／次／單位）；癌症門診醫療按次定額給付（常見 500 元／次／單位）。" },
+          { title: "骨髓移植與特定重建補助", detail: "涵蓋骨髓移植手術（常見 10 萬元／單位）、乳癌義乳重建（每側限一次，常見 5 萬元／單位）、因癌截肢義肢裝設與因癌治療義齒裝設補助。" },
+          { title: "重度癌症豁免保險費", detail: "經醫師診斷確定初次罹患重度癌症之翌日起，豁免以後各期應繳保費，終身癌症保障持續有效。" }
+        ],
+        cautions: [
+          { title: "90 日癌症等待期", detail: "自契約生效日起 <strong>90 日內</strong>確診罹癌者不負理賠責任（依條款退還所繳保費並終止契約）；須經病理切片或條款規定之檢驗確診。" },
+          { title: "定額型給付特性", detail: "本商品屬「療程定額型」防癌險，各項理賠金額取決於實際投保單位數與治療次數，並非依醫院收據金額實支實付。" },
+          { title: "無解約金設計", detail: "因費率計算已考量脫退率，本險無保單價值準備金及解約金。" }
+        ]
+      },
+      {
+        id: 7,
+        code: "07",
+        category: "健康保險",
+        insurer: "南山人壽",
+        insurerType: "壽險",
+        name: "南山人壽新終身醫療保險",
+        contractType: "主約",
+        format: "紙本保單",
+        maskedNo: "N2****7240",
+        policyholder: "賴O弘",
+        insured: "賴O弘",
+        termType: "終身型（帳戶／倍數上限型醫療）",
+        scopeTags: ["住院日額（長天數加倍）", "加護／燒燙傷病房", "住院手術定額", "住院前後門診與出院療養", "急診／緊急醫療運送", "1–6 級失能豁免", "身故／祝壽退還保費機制"],
+        summary: "傳統定額型終身醫療主約（常見代號 NPHI），涵蓋一般住院日額、加護病房、手術倍數、住院前後門診、出院療養與健康增值，並具身故／111 歲祝壽保費返還設計。",
+        benefits: [
+          { title: "住院醫療日額（隨天數階梯加倍）", detail: "第 1～30 日按單位日額 1 倍給付；第 31～90 日按 2 倍給付；第 91 日起按 3 倍給付，減輕長期住院負擔。" },
+          { title: "加護病房暨燒燙傷中心日額", detail: "實際入住加護病房或燒燙傷中心期間，除一般住院日額外，另按單位日額 2 倍給付。" },
+          { title: "住院手術醫療保險金", detail: "因疾病或傷害住院接受手術治療，依條款「手術項目倍數表」乘以投保單位日額定額給付。" },
+          { title: "住院前後門診、出院療養與急診運送", detail: "涵蓋住院前／出院後約定天數內之同病門診補助、出院療養金、急診保險金及緊急醫療運送（救護車）保險金。" },
+          { title: "健康增值與特定項目（依條款版本）", detail: "長期無理賠紀錄享醫療給付增額（健康增值保險金）；部分版本亦含癌症／特定重大疾病定額給付。" },
+          { title: "豁免保費與身故／祝壽返還", detail: "符合 1–6 級失能豁免續期保費；身故或生存至 111 歲按「所繳保險費總和之約定倍數（如 1.05 倍）扣除已領各項醫療保險金」給付餘額。" }
+        ],
+        cautions: [
+          { title: "等待期與給付總上限", detail: "一般疾病等待期 <strong>30 日</strong>（癌症相關項目多為 <strong>90 日</strong>）；終身累計醫療給付設有總額上限（常見為單位日額 3,000 倍）。" },
+          { title: "定額日額／手術倍數機制", detail: "屬定額型終身醫療，依住院天數與手術表倍數給付，非針對自費醫材或高額雜費按收據實支實付。" },
+          { title: "無解約金", detail: "屬健康保險且費率考量脫退率，中途解約無解約金。" }
+        ]
+      },
+      {
+        id: 8,
+        code: "08",
+        category: "健康保險",
+        insurer: "南山人壽",
+        insurerType: "壽險",
+        name: "南山人壽美滿人生長期照顧終身保險",
+        contractType: "主約",
+        format: "紙本保單",
+        maskedNo: "U0****0922",
+        policyholder: "賴O弘",
+        insured: "賴O弘",
+        termType: "終身型（長期照顧險）",
+        scopeTags: ["長期照顧一次關懷金", "長期照顧分期扶助金（最高 16 次）", "完全失能比照長照給付", "1–6 級失能／長照豁免保費", "身故／110 歲祝壽 1.06 倍保費返還"],
+        summary: "終身型長期照顧主約（常見代號 RLTC），當因疾病、意外或老化符合「長期照顧狀態」或「完全失能」時，提供一次性關懷金與按年分期生活扶助金。",
+        benefits: [
+          { title: "長期照顧一次保險金（關懷金）", detail: "經專科醫師診斷確定符合「生理功能障礙（巴氏量表六項日常生活自理能力達三項以上需協助）」或「認知功能障礙（如失智達臨床失智量表中度以上）」，持續達 90 日免責期滿後，按保額 24 倍給付一次金。" },
+          { title: "長期照顧分期保險金（生活扶助金）", detail: "符合長照狀態且免責期滿後，於每週年仍生存且持續符合長照狀態者，定期給付生活扶助金（常見按保額 24 倍給付，最高合計給付 16 次）。" },
+          { title: "完全失能比照給付", detail: "將「完全失能（原全殘廢，如雙目失明等）」納入比照長照機制，經確診即可領取完全失能關懷金及分期生活扶助金。" },
+          { title: "豁免續期保險費", detail: "繳費期間內經診斷符合第 1～6 級失能或長期照顧狀態，自診斷確定日起豁免後續各期保費，保障持續有效。" },
+          { title: "身故／祝壽退還所繳保費", detail: "身故或生存至保險年齡 110 歲，按「應繳保險費總和之 1.06 倍」扣除已領各項長照／完全失能保險金後之餘額給付。" }
+        ],
+        cautions: [
+          { title: "90 日免責期規定", detail: "經診斷符合長期照顧狀態起，須持續達 <strong>90 日以上</strong>未間斷（免責期間），始啟動一次金與分期金給付。" },
+          { title: "定期複評機制", detail: "分期生活扶助金每年申領時，依長照險條款通常須檢具最新診斷書與巴氏量表／失智評估證明仍處於長照狀態。" },
+          { title: "等待期與無解約金", detail: "疾病所致 1–6 級失能豁免設有 30 日等待期；本險考量脫退率設計，故無解約金。" }
+        ]
+      },
+      {
+        id: 9,
+        code: "09",
+        category: "傷害保險",
+        insurer: "台灣人壽",
+        insurerType: "壽險",
+        name: "台灣人壽好易保一年定期傷害保險",
+        contractType: "主約",
+        format: "紙本保單",
+        maskedNo: "10****3170-01",
+        policyholder: "賴O弘",
+        insured: "賴O弘",
+        termType: "一年期定期（意外主約）",
+        scopeTags: ["意外身故保障", "意外 1–11 級失能一次金", "重大燒燙傷給付", "同保單號 3 項附約之主約載體"],
+        summary: "台灣人壽一年期定期意外傷害主約，專保「非由疾病引起之外來突發事故」導致之身故、失能與重大燒燙傷，並作為同保單號（10****3170）下 3 張傷害附約的契約主體。",
+        benefits: [
+          { title: "意外身故保險金／喪葬費用保險金", detail: "於有效期間內遭受意外傷害事故，自事故發生日起 180 日以內致死者，按投保保險金額給付。" },
+          { title: "意外失能保險金（1–11 級）", detail: "因意外傷害事故自發生日起 180 日內致成第 1～11 級失能程度之一，依失能等級表比例（100%～5%）乘以投保保額給付一次金。" },
+          { title: "重大燒燙傷保險金", detail: "因意外致成體表面積達 20% 以上燒燙傷，或顏面燒燙傷合併五官功能障礙（符合健保重大傷病定義），依約定比例給付。" }
+        ],
+        cautions: [
+          { title: "僅限意外事故（不保疾病）", detail: "傷害保險限「非由疾病引起之外來突發事故」，一般疾病住院、癌症或疾病所致身故／失能不在本主約理賠範圍。" },
+          { title: "職業類別與續保管理", detail: "保費與承保條件依被保險人職業等級（1～6 類）計算；若職業變更須主動通知保險公司，以免影響理賠比例。主約停效將影響同號下 3 張附約效力。" }
+        ]
+      },
+      {
+        id: 10,
+        code: "10",
+        category: "傷害保險",
+        insurer: "台灣人壽",
+        insurerType: "壽險",
+        name: "台灣人壽好扶氣一年定期重大傷害失能扶助保險給付附加條款 (本人)",
+        contractType: "附約",
+        format: "紙本保單",
+        maskedNo: "10****3170",
+        policyholder: "賴O弘",
+        insured: "賴O弘",
+        termType: "一年期定期（附約）",
+        scopeTags: ["意外 1–6 級失能年扶助金", "意外 1–6 級失能復健一次金"],
+        summary: "附加於台灣人壽好易保主約（10****3170）下之一年期意外重大失能扶助附加條款，於意外導致嚴重失能時提供連續多年之生活扶助金與一次復健金。",
+        benefits: [
+          { title: "意外第 1～6 級失能扶助保險金", detail: "因意外傷害事故致成條款附表所列第 1～6 級失能程度之一時，自確定日起按約定比例（常見為保額之固定比率）每年定期給付扶助金，常見採連續保證給付 10 年架構。" },
+          { title: "意外第 1～6 級失能復健保險金", detail: "確診符合意外第 1～6 級失能時，另提供一筆一次性失能復健／過渡保險金（以給付一次為限）。" }
+        ],
+        cautions: [
+          { title: "理賠啟動門檻", detail: "僅限「意外傷害事故」所致之第 1～6 級失能；疾病失能或意外第 7～11 級輕度失能不啟動本附加條款。" },
+          { title: "附約從屬性", detail: "須依附於主約（10****3170-01）有效存續，且實際給付比例與保證給付年期依投保年度之附加條款文號為準。" }
+        ]
+      },
+      {
+        id: 11,
+        code: "11",
+        category: "傷害保險",
+        insurer: "台灣人壽",
+        insurerType: "壽險",
+        name: "台灣人壽新傷害醫療保險金日額附約－本人",
+        contractType: "附約",
+        format: "紙本保單",
+        maskedNo: "10****3170",
+        policyholder: "賴O弘",
+        insured: "賴O弘",
+        termType: "一年期定期（附約）",
+        scopeTags: ["意外住院定額日額", "意外骨折未住院／住院不足日數補助"],
+        summary: "附加於台灣人壽傷害主約（10****3170）下之定額型意外醫療附約，針對意外住院按天數給付日額，並涵蓋未住院之骨折定額補償。",
+        benefits: [
+          { title: "意外傷害住院醫療保險金日額", detail: "因意外傷害事故經醫師診斷必須住院治療者，依投保日額乘以實際住院日數定額給付（同一次傷害最高以 90 日為限）。" },
+          { title: "意外骨折保險金（未住院／住院不足）", detail: "因意外導致骨折但未住院，或實際住院日數未達條款「骨折別所定日數表」者，按「完全骨折（1/2 日額）、不完全骨折（1/4 日額）、骨骼龜裂（1/8 日額）」比例換算定額給付。" }
+        ],
+        cautions: [
+          { title: "同一次事故 90 日上限", detail: "同一次意外傷害事故之住院及骨折換算給付，合計最高給付日數通常以 <strong>90 日</strong> 為限，且牙齒（齒槽）不屬於骨折理賠範圍。" },
+          { title: "定額型可搭配實支實付", detail: "本附約為定額給付（憑診斷證明書申請），可與同保單號下之「龍好意實支實付」附約併同申請理賠。" }
+        ]
+      },
+      {
+        id: 12,
+        code: "12",
+        category: "傷害保險",
+        insurer: "台灣人壽",
+        insurerType: "壽險",
+        name: "台灣人壽龍好意實支實付型傷害醫療保險附約",
+        contractType: "附約",
+        format: "紙本保單",
+        maskedNo: "10****3170",
+        policyholder: "賴O弘",
+        insured: "賴O弘",
+        termType: "一年期定期（附約）",
+        scopeTags: ["意外門診實支實付", "意外住院自費醫療實支實付"],
+        summary: "附加於台灣人壽傷害主約（10****3170）下之實支實付型傷害醫療附約（代號 NAMR），在投保限額內核實理賠意外門診與住院所產生的健保不給付自費醫療費用。",
+        benefits: [
+          { title: "傷害醫療實支實付保險金（門診＋住院）", detail: "因意外傷害事故於登記合格醫院或診所治療，超過全民健康保險給付之實際醫療費用（例如自費醫材、鋼板鋼釘、自費藥品、掛號與部分負擔等），於每次事故投保限額內憑收據核實給付。" }
+        ],
+        cautions: [
+          { title: "僅限意外醫療（無身故給付）", detail: "屬純意外醫療實支實付附約，不包含疾病醫療，亦無身故保險金。" },
+          { title: "續保與職業等級規範", detail: "屬一年期附約（非保證續保，最高可續保年齡依條款常見為 85 歲），保費隨職業類別調整，且非以健保身分就醫時通常按實際費用一定比例（如 65%～70%）折算給付。" }
+        ]
+      },
+      {
+        id: 13,
+        code: "13",
+        category: "傷害保險",
+        insurer: "富邦產物",
+        insurerType: "產險",
+        name: "新十全大補增安心版(112.03)計畫A方案一",
+        contractType: "主約",
+        format: "電子保單・已存證",
+        maskedNo: "06****1877",
+        policyholder: "吳O桂",
+        insured: "賴O弘",
+        termType: "一年期定期（產險綜合意外專案）",
+        scopeTags: ["意外身故 100 萬", "意外失能 5–100 萬＋1–3 級補助 100 萬", "大眾運輸／天災／海外增額", "意外住院日額＋骨折＋實支實付", "燒燙傷／顏面整型", "家庭成員意外責任險"],
+        summary: "富邦產物一年期個人傷害綜合專案「計畫A＋方案一」，單張整合意外身故失能、特定事故高額增額、意外住院日額、實支實付、燒燙傷及日常生活第三人責任保障（要保人為吳O桂）。",
+        benefits: [
+          { title: "意外身故與失能（專案參考額度）", detail: "意外身故 <strong>100 萬元</strong>；意外 1–11 級失能 <strong>5 萬～100 萬元</strong>；1–3 級傷害失能生活補助金 <strong>100 萬元</strong>。" },
+          { title: "特定意外事故增額給付", detail: "搭乘大眾運輸增額 <strong>500 萬元</strong>（合計最高 600 萬）；海外傷害、電梯意外、一氧化碳中毒、地震、颱風洪水土石流各增額 <strong>100 萬元</strong>（合計最高 200 萬）。" },
+          { title: "意外住院日額、加護／燒燙傷病房與補助金", detail: "意外住院日額 <strong>500 元／日</strong> ＋ 安心療養 <strong>500 元／日</strong>（最高 90 日）；加護病房 <strong>1,000 元／日</strong>；燒燙傷病房 <strong>2,000 元／日</strong>；骨折未住院最高 <strong>1.5 萬元</strong>；住院達 3 日補助 5,000 元、達 8–14 日另補助 2,500 元（15 日以上 5,000 元）。" },
+          { title: "傷害醫療實支實付與門診手術（方案一）", detail: "傷害醫療實支實付每次事故限額 <strong>1 萬元</strong>（住院時額外增額 <strong>1 萬元</strong>）；傷害門診手術定額 <strong>1,000 元／次</strong>；緊急救護車費用限額實支最高 <strong>2,500 元／次</strong>。" },
+          { title: "特定燒燙傷、顏面整型與家庭責任險", detail: "特定燒燙傷（6 級 11 項）<strong>100 萬元</strong>；顏面傷害整型費用 <strong>100 萬元</strong>；家庭成員意外責任保險 <strong>20 萬元</strong>；第三人慰問金費用 <strong>4 萬元</strong>。" }
+        ],
+        cautions: [
+          { title: "產險實支實付收據規定", detail: "本專案傷害醫療實支實付通常限以<strong>正本收據</strong>申請（非健保身分就醫以 70% 折算）；申請理賠時須留意與其他意外實支之正副本收據協調。" },
+          { title: "一年期非保證續保", detail: "產險傷害專案為一年一約，不保證續保，且費率與承保條件依職業類別與保險公司年度核保政策辦理。" }
+        ],
+        renewalNote: "註：保險存摺中另列有 2 筆失效紀錄（保單號 06****0179、CH****0684），均為本同款「富邦產物新十全大補增安心版(112.03)計畫A方案一」之前兩年度期滿續保紀錄，目前由本有效保單（06****1877）接續保障。"
+      }
+    ];
+
+    const SCOPE_MATRIX = [
+      {
+        title: "身故與祝壽保障",
+        color: "#D99B26",
+        desc: "含一般疾病／意外身故、高齡祝壽，以及醫療／長照險之保費返還機制",
+        ids: [1, 2, 3, 4, 5, 7, 8, 9, 13]
+      },
+      {
+        title: "失能與長期照顧扶助",
+        color: "#8C5E3C",
+        desc: "涵蓋完全失能一次金、1–6 級失能年扶助、長照分期扶助與意外失能補助",
+        ids: [1, 2, 3, 4, 5, 8, 9, 10, 13]
+      },
+      {
+        title: "住院、手術與醫療補助",
+        color: "#1D88B8",
+        desc: "包含疾病／意外住院日額、定額手術、老年醫材補助與意外實支實付",
+        ids: [1, 7, 11, 12, 13]
+      },
+      {
+        title: "癌症專屬保障",
+        color: "#B54A3C",
+        desc: "涵蓋初次罹癌一次金、癌症住院手術放化療與特定重建補助",
+        ids: [6, 7]
+      },
+      {
+        title: "意外事故、燒燙傷與責任",
+        color: "#D96B43",
+        desc: "特定交通／天災／海外增額、重大燒燙傷、顏面整型、骨折與第三人責任",
+        ids: [1, 9, 10, 11, 12, 13]
+      },
+      {
+        title: "豁免續期保費機制",
+        color: "#2F7D4E",
+        desc: "符合特定失能、長照或重度癌症條件時免繳後續保費且保障持續有效",
+        ids: [1, 2, 3, 4, 5, 6, 7, 8]
+      }
+    ];
+
+    const CAT_STYLE = {
+      "人壽保險": { ribbon: "cat-life", badge: "badge-cat-life" },
+      "健康保險": { ribbon: "cat-health", badge: "badge-cat-health" },
+      "傷害保險": { ribbon: "cat-accident", badge: "badge-cat-accident" }
+    };
+
+    const state = {
+      catFilter: "全部",
+      query: ""
+    };
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function shortLabel(p) {
+      const shortMap = {
+        1: "友邦滿扶保",
+        2: "宏泰宏觀人生",
+        3: "富邦平準終身",
+        4: "富邦終身丙型",
+        5: "遠雄雄安心FX7",
+        6: "元大終身防癌",
+        7: "南山新終身醫療",
+        8: "南山美滿長照",
+        9: "台壽好易保",
+        10: "台壽好扶氣",
+        11: "台壽新傷害日額",
+        12: "台壽龍好意實支",
+        13: "富邦新十全大補"
+      };
+      return shortMap[p.id] || p.name;
+    }
+
+    function renderScopeMatrix() {
+      const container = document.getElementById("scopeMatrix");
+      container.innerHTML = SCOPE_MATRIX.map(item => {
+        const chips = item.ids.map(id => {
+          const p = COVERAGE_DETAILS.find(x => x.id === id);
+          return `<a href="#policy-${p.id}" class="scope-chip" onclick="ensureVisibleAndJump(${p.id})"><span class="chip-num">#${p.code}</span>${escapeHtml(shortLabel(p))}</a>`;
+        }).join("");
+
+        return `
+          <div class="scope-card">
+            <div class="scope-card-head">
+              <h3 class="scope-card-title">
+                <span class="scope-dot" style="background:${item.color};"></span>
+                ${escapeHtml(item.title)}
+              </h3>
+              <span class="scope-count">${item.ids.length} 張涵蓋</span>
+            </div>
+            <p class="scope-desc">${escapeHtml(item.desc)}</p>
+            <div class="scope-chips">${chips}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function ensureVisibleAndJump(id) {
+      // If current filters hide the clicked policy, reset filters so anchor jump always works
+      const visible = getFiltered().some(p => p.id === id);
+      if (!visible) {
+        resetFilters();
+      }
+    }
+
+    function getFiltered() {
+      const q = state.query.trim().toLowerCase();
+      return COVERAGE_DETAILS.filter(p => {
+        if (state.catFilter !== "全部" && p.category !== state.catFilter) return false;
+        if (!q) return true;
+        const haystack = [
+          p.code, p.category, p.insurer, p.name, p.contractType, p.maskedNo,
+          p.policyholder, p.termType, p.summary,
+          ...p.scopeTags,
+          ...p.benefits.map(b => b.title + " " + b.detail),
+          ...p.cautions.map(c => c.title + " " + c.detail),
+          p.renewalNote || ""
+        ].join(" ").toLowerCase();
+        return haystack.includes(q);
+      });
+    }
+
+    function renderDetailCards() {
+      const items = getFiltered();
+      document.getElementById("resultCount").innerHTML = `目前顯示 <strong>${items.length}</strong> 項保單詳解`;
+      const container = document.getElementById("coverageList");
+
+      if (items.length === 0) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <p>找不到符合目前搜尋或分類條件的保單保障說明</p>
+            <button type="button" class="btn-reset" onclick="resetFilters()">重設篩選條件</button>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = items.map(p => {
+        const st = CAT_STYLE[p.category];
+        const contractBadge = p.contractType === "主約"
+          ? `<span class="badge badge-main">主約</span>`
+          : `<span class="badge badge-rider">附約</span>`;
+
+        const scopeTagsHtml = p.scopeTags.map(t => `<span class="scope-tag">${escapeHtml(t)}</span>`).join("");
+        const benefitsHtml = p.benefits.map(b => `
+          <li class="benefit-item">
+            <strong>${escapeHtml(b.title)}：</strong>${b.detail}
+          </li>
+        `).join("");
+        const cautionsHtml = p.cautions.map(c => `
+          <li class="caution-item">
+            <strong>${escapeHtml(c.title)}：</strong>${c.detail}
+          </li>
+        `).join("");
+        const renewalHtml = p.renewalNote
+          ? `<div class="renewal-note">${escapeHtml(p.renewalNote)}</div>`
+          : "";
+
+        return `
+          <article class="detail-card" id="policy-${p.id}">
+            <div class="detail-ribbon ${st.ribbon}" aria-hidden="true"></div>
+            <div class="detail-body">
+              <div class="detail-top">
+                <div class="detail-id-title">
+                  <div class="badge-cluster">
+                    <span class="num-pill">#${p.code}</span>
+                    ${contractBadge}
+                    <span class="badge ${st.badge}">${escapeHtml(p.category)}</span>
+                    <span class="badge badge-format">${escapeHtml(p.format)}</span>
+                    <span class="badge badge-format">${escapeHtml(p.termType)}</span>
+                  </div>
+                  <h3 class="detail-name">${escapeHtml(p.name)}</h3>
+                  <div class="detail-meta-inline">
+                    <span>承保公司：<strong>${escapeHtml(p.insurer)}</strong>（${escapeHtml(p.insurerType)}）</span>
+                    <span>保單號：<span class="policy-no">${escapeHtml(p.maskedNo)}</span></span>
+                    <span>要保人：<strong>${escapeHtml(p.policyholder)}</strong></span>
+                    <span>被保險人：<strong>${escapeHtml(p.insured)}</strong></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="scope-tags-row" aria-label="核心理賠範圍">${scopeTagsHtml}</div>
+              <p class="detail-summary">${escapeHtml(p.summary)}</p>
+
+              <div class="detail-columns">
+                <div class="detail-box">
+                  <h4 class="detail-box-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C5A059" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                    主要理賠範圍與保障內容
+                  </h4>
+                  <ul class="benefit-list">${benefitsHtml}</ul>
+                </div>
+
+                <div class="detail-box box-caution">
+                  <h4 class="detail-box-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8C5E3C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                    條款重要機制與注意事項
+                  </h4>
+                  <ul class="caution-list">${cautionsHtml}</ul>
+                </div>
+              </div>
+
+              ${renewalHtml}
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function resetFilters() {
+      state.catFilter = "全部";
+      state.query = "";
+      document.getElementById("searchInput").value = "";
+      document.getElementById("searchClear").classList.remove("visible");
+      document.querySelectorAll(".pill-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.cat === "全部");
+      });
+      renderDetailCards();
+    }
+
+    function bindControls() {
+      document.querySelectorAll(".pill-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.catFilter = btn.dataset.cat;
+          document.querySelectorAll(".pill-btn").forEach(b => b.classList.toggle("active", b === btn));
+          renderDetailCards();
+        });
+      });
+
+      const searchInput = document.getElementById("searchInput");
+      const searchClear = document.getElementById("searchClear");
+      searchInput.addEventListener("input", () => {
+        state.query = searchInput.value;
+        searchClear.classList.toggle("visible", state.query.length > 0);
+        renderDetailCards();
+      });
+      searchClear.addEventListener("click", () => {
+        state.query = "";
+        searchInput.value = "";
+        searchClear.classList.remove("visible");
+        searchInput.focus();
+        renderDetailCards();
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderScopeMatrix();
+      bindControls();
+      renderDetailCards();
+
+      // If opened with a hash like #policy-6, scroll smoothly to it after dynamic render
+      if (window.location.hash) {
+        const target = document.querySelector(window.location.hash);
+        if (target) {
+          setTimeout(() => target.scrollIntoView({ behavior: "smooth", block: "start" }), 80);
+        }
+      }
+    });
+  </script>
+</body>
+</html>

@@ -4,7 +4,8 @@
 
 ## 線上瀏覽
 
-- GitHub Pages：https://garfiwang.github.io/policy-review-20261222/
+- 保單總覽與分類分析：https://garfiwang.github.io/policy-review-20261222/
+- 各保單理賠範圍與保障內容詳解：https://garfiwang.github.io/policy-review-20261222/coverage.html
 
 ## 隱私與說明
 
