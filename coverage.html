@@ -926,9 +926,9 @@
           </div>
           <h1 class="site-title font-serif">賴先生｜各保單理賠範圍與保障內容詳解</h1>
           <p class="site-subtitle">
-            <span>逐張拆解 13 項有效商品之理賠範圍、給付項目與條款重點</span>
+            <span>逐張拆解 19 項有效商品之理賠範圍、給付項目與條款重點</span>
             <span class="subtitle-sep" aria-hidden="true">｜</span>
-            <span>整理日期：2026/12/23</span>
+            <span>更新日期：2026/12/27（補齊 6 張附約）</span>
             <span class="subtitle-sep" aria-hidden="true">｜</span>
             <span>客觀條款機制彙整</span>
           </p>
@@ -959,11 +959,22 @@
 
   <main>
     <div class="container">
+      <!-- Update Callout Banner -->
+      <div style="background:linear-gradient(135deg,#EDF7FC 0%,#FCF9F5 100%);border:1px solid #B3DCEB;border-left:5px solid #1D88B8;border-radius:14px;padding:14px 18px;margin-bottom:22px;box-shadow:var(--shadow-sm);font-size:13px;line-height:1.6;">
+        <div style="font-weight:800;color:#135E80;margin-bottom:4px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+          <span>重大更新：已確認持有【疾病＋意外醫療實支實付】</span>
+          <span style="background:#1D88B8;color:#FFFFFF;font-size:11px;padding:1px 8px;border-radius:999px;">#14 宏泰享醫靠 NHS</span>
+        </div>
+        <div style="color:var(--deepbrown);">
+          依據 2026/12/27 補傳之 5 張截圖，已新增 <strong>#14～#19 共 6 張有效附約詳解</strong>（宏泰享醫靠實支實付、富邦 20PHIK、遠雄 HJ4、南山傷害附約 AI、南山新意外骨折 PBBR、南山新傷害附約 NAI），並更新 <strong>#03 富邦平準終身壽險（20LWK）</strong> 條款說明。
+        </div>
+      </div>
+
       <!-- Section 1: Risk Scenario Quick Index -->
       <section class="section" aria-label="理賠情境對照速查">
         <div class="section-heading">
           <h2>理賠情境 × 保單快速對照</h2>
-          <span>客觀整理現有 13 項有效商品各自涵蓋之主要理賠範圍（點擊編號直達詳解）</span>
+          <span>客觀整理現有 19 項有效商品各自涵蓋之主要理賠範圍（點擊編號直達詳解）</span>
         </div>
         <div class="scope-grid" id="scopeMatrix"></div>
       </section>
@@ -971,7 +982,7 @@
       <!-- Section 2: Filter & Search -->
       <section class="section" aria-label="逐張保單保障內容詳解">
         <div class="section-heading">
-          <h2>13 項有效保單逐張保障詳解</h2>
+          <h2>19 項有效保單逐張保障詳解</h2>
           <span>依商品條款拆解給付項目、啟動條件、等待期與注意事項（歷史 2 筆失效同款續保併註於第 13 項）</span>
         </div>
 
@@ -979,17 +990,17 @@
           <div class="controls-box">
             <div class="controls-row">
               <div class="filter-pills" role="group" aria-label="險種大類篩選">
-                <button type="button" class="pill-btn active" data-cat="全部">全部商品 (13)</button>
+                <button type="button" class="pill-btn active" data-cat="全部">全部商品 (19)</button>
                 <button type="button" class="pill-btn" data-cat="人壽保險">人壽保險 (5)</button>
-                <button type="button" class="pill-btn" data-cat="健康保險">健康保險 (3)</button>
-                <button type="button" class="pill-btn" data-cat="傷害保險">傷害保險 (5)</button>
+                <button type="button" class="pill-btn" data-cat="健康保險">健康保險 (6)</button>
+                <button type="button" class="pill-btn" data-cat="傷害保險">傷害保險 (8)</button>
               </div>
-              <div class="result-count" id="resultCount">目前顯示 <strong>13</strong> 項保單詳解</div>
+              <div class="result-count" id="resultCount">目前顯示 <strong>19</strong> 項保單詳解</div>
             </div>
             <div class="controls-row">
               <div class="search-wrap">
                 <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-                <input type="text" id="searchInput" class="search-input" placeholder="搜尋理賠項目或關鍵字（如：骨折、實支實付、燒燙傷、長照、癌症、豁免、等待期）..." aria-label="搜尋理賠範圍與保障內容" />
+                <input type="text" id="searchInput" class="search-input" placeholder="搜尋理賠項目或關鍵字（如：實支實付、工作能力、骨折、燒燙傷、長照、癌症、227）..." aria-label="搜尋理賠範圍與保障內容" />
                 <button type="button" id="searchClear" class="search-clear" title="清除搜尋" aria-label="清除搜尋">×</button>
               </div>
             </div>
@@ -1013,7 +1024,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <strong>問大師家族辦公室</strong>｜整理日期 2026-12-23｜各保單理賠範圍與保障內容詳解
+      <strong>問大師家族辦公室</strong>｜更新日期 2026-12-27｜各保單理賠範圍與保障內容詳解（共 19 項有效商品）
     </div>
   </footer>
 
@@ -1057,7 +1068,7 @@
         name: "宏泰人壽宏觀人生終身壽險(不分紅保單)",
         contractType: "主約",
         format: "紙本保單",
-        maskedNo: "11****2933",
+        maskedNo: "11****2933-01",
         policyholder: "賴O弘",
         insured: "賴O弘",
         termType: "終身型（不分紅）",
@@ -1083,21 +1094,21 @@
         name: "富邦平準終身壽險",
         contractType: "主約",
         format: "紙本保單",
-        maskedNo: "L1****5934-01",
+        maskedNo: "L1****5934-01 (20LWK)",
         policyholder: "吳OOOOOOO",
         insured: "賴O弘",
-        termType: "終身型（平準保額）",
-        scopeTags: ["身故保障", "完全失能保障", "祝壽保險金", "失能豁免保費"],
-        summary: "平準保額型傳統終身壽險主約，繳費期間保費固定、保障額度平準不變，提供身故、完全失能與高齡祝壽保障（要保人為吳OOOOOOO）。",
+        termType: "終身型（20年期平準・20LWK）",
+        scopeTags: ["身故保障", "完全失能保障", "祝壽保險金", "失能豁免保費", "附約載體（20PHIK）"],
+        summary: "富邦人壽 20 年期平準保額傳統終身壽險主約（代碼 20LWK，不分紅），繳費期間保費固定、保障額度平準不變，並為同組 #15「20PHIK 終身醫療附約」之主約載體（要保人為吳OOOOOOO）。",
         benefits: [
-          { title: "身故保險金／喪葬費用保險金", detail: "契約有效期間內身故，依投保年度對應之條款約定（多按保險金額、年繳保費總和或保單價值準備金依約定公式／較大者）給付身故保險金。" },
-          { title: "完全失能保險金（原全殘廢）", detail: "有效期間內因疾病或意外致成條款所列完全失能等級之一，按約定給付完全失能保險金，契約終止。" },
-          { title: "祝壽保險金", detail: "被保險人生存至條款約定之保險年齡上限（依投保年度條款多為 100 歲或 110 歲）時，給付祝壽保險金。" },
-          { title: "失能豁免保險費（依版本）", detail: "多數富邦平準終身壽險版本於繳費期間內致成 2–6 級失能時豁免後續保費（部分早年版本條款依原契約約定為準）。" }
+          { title: "身故保險金／喪葬費用保險金", detail: "契約有效期間內身故，依保單條款約定（20LWK 系列）給付身故保險金。" },
+          { title: "全殘廢／完全失能保險金", detail: "有效期間內因疾病或意外致成條款所列完全失能等級之一，按約定給付完全失能保險金，契約終止。" },
+          { title: "祝壽保險金", detail: "被保險人生存至條款約定之高齡上限（如 99 歲或 100 歲，依原保單條款）時，給付祝壽保險金，契約終止。" },
+          { title: "失能豁免保險費", detail: "於 20 年繳費期間內若致成條款約定之特定殘廢／失能等級，免繳後續各期保險費，契約持續有效。" }
         ],
         cautions: [
-          { title: "早年版本代數差異", detail: "富邦人壽（含早年合併安泰人壽）歷年有多代平準終身壽險，是否含分紅、老年提前給付或舊制殘廢表定義，需核對紙本保單封面商品代號與文號。" },
-          { title: "要保人與同組編號", detail: "本保單與同組保單號 <strong>L1****5934-02</strong> 皆由要保人「吳OOOOOOO」投保，保單變更、借款或解約權利歸屬要保人。" }
+          { title: "不分紅與代號確認", detail: "補件截圖已確認本張主約完整代號為 <strong>20LWK</strong>（20 年期平準終身壽險），屬不分紅傳統主約；若中途申請減額繳清，應注意對附約 <strong>20PHIK</strong> 之連動規定。" },
+          { title: "要保人與同組編號", detail: "本保單與同組 -01 附約（20PHIK）及 -02（丙型）皆由要保人「吳OOOOOOO」投保，保單變更、借款或解約權利歸屬要保人。" }
         ]
       },
       {
@@ -1135,7 +1146,7 @@
         name: "遠雄人壽雄安心終身保險(106)FX7",
         contractType: "主約",
         format: "紙本保單",
-        maskedNo: "10****0666",
+        maskedNo: "10****0666-00",
         policyholder: "賴O弘",
         insured: "賴O弘",
         termType: "終身型（106 年版 FX7）",
@@ -1190,7 +1201,7 @@
         name: "南山人壽新終身醫療保險",
         contractType: "主約",
         format: "紙本保單",
-        maskedNo: "N2****7240",
+        maskedNo: "N2****2401",
         policyholder: "賴O弘",
         insured: "賴O弘",
         termType: "終身型（帳戶／倍數上限型醫療）",
@@ -1219,7 +1230,7 @@
         name: "南山人壽美滿人生長期照顧終身保險",
         contractType: "主約",
         format: "紙本保單",
-        maskedNo: "U0****0922",
+        maskedNo: "U0****9221",
         policyholder: "賴O弘",
         insured: "賴O弘",
         termType: "終身型（長期照顧險）",
@@ -1361,6 +1372,162 @@
           { title: "一年期非保證續保", detail: "產險傷害專案為一年一約，不保證續保，且費率與承保條件依職業類別與保險公司年度核保政策辦理。" }
         ],
         renewalNote: "註：保險存摺中另列有 2 筆失效紀錄（保單號 06****0179、CH****0684），均為本同款「富邦產物新十全大補增安心版(112.03)計畫A方案一」之前兩年度期滿續保紀錄，目前由本有效保單（06****1877）接續保障。"
+      },
+      {
+        id: 14,
+        code: "14",
+        category: "健康保險",
+        insurer: "宏泰人壽",
+        insurerType: "壽險",
+        name: "宏泰人壽享醫靠醫療費用健康保險附約",
+        contractType: "附約",
+        format: "紙本保單",
+        maskedNo: "11****2933-02",
+        policyholder: "賴O弘",
+        insured: "賴O弘",
+        termType: "一年期定期（保證續保至 75 歲）",
+        scopeTags: ["疾病＋意外醫療實支實付", "病房費差額（ICU／燒燙傷 3 倍）", "住院雜費與手術共用額度", "門診手術（健保 227）", "概括式條款・正本理賠", "本次補件新增"],
+        summary: "【2026/12/27 補件新增】目前名下唯一一張涵蓋「疾病與意外」之實支實付型醫療費用健康保險附約（NHS 系列），採概括式雜費條款並具保證續保至 75 歲特性。",
+        benefits: [
+          { title: "每日病房費用保險金", detail: "因疾病或意外住院時，按投保限額補貼病房費差額；若入住<strong>加護病房（ICU）或燒燙傷中心</strong>，該日限額提升為原限額的 <strong>3 倍</strong>。" },
+          { title: "住院醫療費用保險金（雜費＋住院手術共用）", detail: "採<strong>概括式條款</strong>，超過健保給付之必要性自費藥品、特殊醫材、達文西耗材等醫療費用於限額內實支實付；<strong>住院手術費用與住院雜費共用同一額度</strong>。" },
+          { title: "門診手術費用保險金", detail: "提供符合全民健康保險醫療費用支付標準第二部第二章第七節（<strong>健保 227</strong>）列舉範圍之門診手術費用補償。" }
+        ],
+        cautions: [
+          { title: "正本收據理賠＋非健保 70% 給付", detail: "須檢附<strong>醫療費用收據正本</strong>理賠（無法以副本申請）；若未以健保身分就醫，按實際支出費用 <strong>70%</strong> 折算。" },
+          { title: "手術限縮與共用額度特性", detail: "住院／門診手術均受 <strong>健保 227 條款</strong>限制，且住院手術與雜費<strong>共用額度</strong>；門診手術額度較低且對「門診手術雜費」保障較有限。" },
+          { title: "等待期與續保上限", detail: "一般疾病等待期 <strong>30 日</strong>（意外無等待期）；保證續保最高至 <strong>75 歲</strong>，須留意 75 歲後之醫療自費準備與原投保計畫單位額度。" }
+        ]
+      },
+      {
+        id: 15,
+        code: "15",
+        category: "健康保險",
+        insurer: "富邦人壽",
+        insurerType: "壽險",
+        name: "富邦住院醫療定額給付終身健康保險附約",
+        contractType: "附約",
+        format: "紙本保單",
+        maskedNo: "L1****5934-01 (20PHIK)",
+        policyholder: "吳OOOOOOO",
+        insured: "賴O弘",
+        termType: "終身型（定額醫療附約・20PHIK）",
+        scopeTags: ["住院醫療定額日額", "加護／燒燙傷病房", "住院／門診手術比率", "住院前後門診（各 2 週）", "出院療養與急診轉送", "本次補件新增"],
+        summary: "【2026/12/27 補件新增】附加於富邦平準終身壽險（20LWK）下之 20 年期終身定額醫療附約（代碼 PHIK），不論實際收據金額，依住院天數與手術比率表提供終身定額補助（要保人為吳OOOOOOO）。",
+        benefits: [
+          { title: "住院醫療、加護與燒燙傷病房日額", detail: "疾病或意外住院按實際天數給付單位日額；入住加護病房或燒燙傷中心另按天數額外加給定額保險金。" },
+          { title: "住院／門診手術費用保險金", detail: "依保單「手術項目給付比率表」（常見 4%～500%）乘以投保單位日額定額給付。" },
+          { title: "出院療養、前後門診與急診轉送", detail: "涵蓋出院療養補助、住院前 2 週及出院後 2 週內之同病門診日額，以及條款約定之急診與緊急醫療轉送給付。" },
+          { title: "豁免續期保費（依原版本）", detail: "於繳費期間符合條款約定之失能等級時，豁免續期保費且保障繼續有效。" }
+        ],
+        cautions: [
+          { title: "定額型非實支實付", detail: "本附約僅憑診斷書確認住院天數與手術項目定額給付，不直接補貼自費醫材或昂貴藥品差額。" },
+          { title: "等待期與無解約金", detail: "疾病等待期 <strong>30 日</strong>（意外無等待期）；因費率考量脫退率設計，<strong>無保單價值準備金及解約金</strong>。" },
+          { title: "要保人權益歸屬", detail: "要保人為「吳OOOOOOO」，相關變更須由要保人提出，實際計畫日額與條款細節依原保單正本為準。" }
+        ]
+      },
+      {
+        id: 16,
+        code: "16",
+        category: "健康保險",
+        insurer: "遠雄人壽",
+        insurerType: "壽險",
+        name: "遠雄人壽新溫馨終身醫療健康保險附約(103)HJ4",
+        contractType: "附約",
+        format: "紙本保單",
+        maskedNo: "10****0666-01",
+        policyholder: "賴O弘",
+        insured: "賴O弘",
+        termType: "終身型（無理賠總上限・HJ4）",
+        scopeTags: ["住院日額（最高 1.75 倍）", "加護／燒燙傷加給 2 倍", "住院＋門診手術倍數表", "前後門診（手術延至出院後 14 天）", "無累計理賠總上限", "本次補件新增"],
+        summary: "【2026/12/27 補件新增】附加於遠雄雄安心終身保險 FX7 下之終身定額醫療附約（103 年版 HJ4），最大特色為「無累計理賠總上限」，並涵蓋住院、長天數加倍與門診／住院手術定額給付。",
+        benefits: [
+          { title: "住院醫療日額（隨天數階梯加倍）", detail: "同一次住院第 1～30 日按 <strong>100%</strong> 日額；第 31～180 日按 <strong>150%</strong>；第 181～365 日按 <strong>175%</strong>（同次最高 365 日）。" },
+          { title: "加護病房暨燒燙傷中心加給", detail: "入住期間除一般住院日額外，另加給單位日額 <strong>2 倍</strong>（合計 3 倍）。" },
+          { title: "住院醫療補助與前後門診", detail: "提供住院醫療補助日額；住院前 7 天／出院後 7 天（若有接受手術延長至出院後 <strong>14 天</strong>）之同病門診按日額 25% 給付。" },
+          { title: "住院與門診手術費用保險金", detail: "依千餘項手術項目及倍數表（最高通常達 100 倍），按「日額 × 手術倍數」定額給付，涵蓋住院及符合約定之門診手術。" }
+        ],
+        cautions: [
+          { title: "定額型給付＋保費調整條款", detail: "屬定額給付型（非收據實支實付）；且條款設計含有平準費率經驗變動之「保費調整機制」。" },
+          { title: "30 日疾病等待期", detail: "自生效／復效日起 <strong>30 日</strong>後發生之疾病始負保險責任；意外傷害無等待期。" },
+          { title: "無累計總上限優勢", detail: "與傳統帳戶型／倍數上限型終身醫療不同，HJ4 不受 2,500～3,000 倍累計理賠總額終止限制。" }
+        ]
+      },
+      {
+        id: 17,
+        code: "17",
+        category: "傷害保險",
+        insurer: "南山人壽",
+        insurerType: "壽險",
+        name: "南山人壽傷害保險附約",
+        contractType: "附約",
+        format: "紙本保單",
+        maskedNo: "N2****2402",
+        policyholder: "賴O弘",
+        insured: "賴O弘",
+        termType: "一年期定期（意外工作補償・AI）",
+        scopeTags: ["意外身故／失能", "意外喪失工作能力（薪資補償）", "意外住院醫療日額", "意外手術費用", "本次補件新增"],
+        summary: "【2026/12/27 補件新增】附加於南山新終身醫療主約下之經典一年期傷害附約（常見代號 AI），除意外身故與失能外，核心特色為「意外喪失工作能力（停工薪資補償）」及意外住院／手術給付。",
+        benefits: [
+          { title: "意外身故與失能保險金", detail: "遭受非由疾病引起之外來突發事故，180 日內致死或失能依約定比例給付（部分版本含特定交通意外加倍）。" },
+          { title: "意外喪失工作能力保險金（薪資補償）", detail: "完全不能從事原來工作時，每週按保額比例給付（常見為保額 7.5‰，上限 52 週）；部分不能從事原來工作給付比例較低（常見 1.25‰）；永久不能從事任何工作滿 52 週後轉按月給付（常見 1/120，最長 15 年）。" },
+          { title: "意外住院醫療與手術費用", detail: "意外住院期間按週／日數比例定額給付（常見每週 2.5‰），並依條款手術費用表給付意外手術費用。" }
+        ],
+        cautions: [
+          { title: "工作證明與理賠審查嚴格", detail: "申領「喪失工作能力」須證明事故當時具報酬工作、因傷確實無法從事原來工作（通常需診斷書、請假／薪資證明），特休帶薪請假常見認定爭議。" },
+          { title: "僅限意外且具續保年齡上限", detail: "不保疾病事故；屬一年期附約，條款通常設有最高續保年齡（如 65 歲年度末，依原保單條款確認）。" }
+        ]
+      },
+      {
+        id: 18,
+        code: "18",
+        category: "傷害保險",
+        insurer: "南山人壽",
+        insurerType: "壽險",
+        name: "南山人壽新意外骨折及特定手術傷害保險附約",
+        contractType: "附約",
+        format: "紙本保單",
+        maskedNo: "U0****9222",
+        policyholder: "賴O弘",
+        insured: "賴O弘",
+        termType: "一年期定期（意外骨折特定手術）",
+        scopeTags: ["意外身故／完全失能", "開放／閉鎖性骨折分級定額", "內臟／腦損傷手術", "脫臼切開手術", "本次補件新增"],
+        summary: "【2026/12/27 補件新增】附加於南山美滿人生長照主約下之一年期定額型意外骨折及特定手術附約（PBBR 系列），理賠以診斷書為準，不須醫療收據。",
+        benefits: [
+          { title: "意外身故與完全失能保險金", detail: "因意外傷害事故自發生日起 180 日內身故或致成完全失能（第一級），按本附約保險金額給付。" },
+          { title: "意外骨折保險金（依傷勢分級）", detail: "區分開放性骨折（比例最高，約 0.5%～35%）、閉鎖性骨折有開刀（約 0.375%～26.25%）、閉鎖性未開刀（約 0.125%～8.75%）；龜裂等按條款附表折算，同一事故限給付 1 次。" },
+          { title: "意外內臟或腦損傷手術保險金", detail: "因意外導致胸腹腔內臟或腦損傷並接受專科醫師外科手術治療，按保額約定比例（常見 25%）定額給付。" },
+          { title: "意外脫臼切開手術保險金", detail: "意外關節脫臼並施行「切開術（開刀縫合，不含單純徒手整復）」治療時，依部位按保額約 5%～15% 定額給付。" }
+        ],
+        cautions: [
+          { title: "定額給付・切開術定義嚴格", detail: "脫臼須實際「開刀切開並縫合」始符合給付條件，徒手整復或穿刺不在理賠範圍。" },
+          { title: "僅限意外事故（停售舊約）", detail: "不保疾病所致骨折或手術；實際骨折比例表與續保年齡上限依保單正本條款為準。" }
+        ]
+      },
+      {
+        id: 19,
+        code: "19",
+        category: "傷害保險",
+        insurer: "南山人壽",
+        insurerType: "壽險",
+        name: "南山人壽新傷害保險附約",
+        contractType: "附約",
+        format: "紙本保單",
+        maskedNo: "U0****9223",
+        policyholder: "賴O弘",
+        insured: "賴O弘",
+        termType: "一年期定期（意外工作補償・NAI）",
+        scopeTags: ["意外身故保障", "意外 1–11 級失能一次金", "完全／部分喪失工作能力", "最長 15 年月付扶助", "本次補件新增"],
+        summary: "【2026/12/27 補件新增】附加於南山美滿人生長照主約下之一年期新傷害保險附約（NAI 系列），除意外身故與 1–11 級失能一次金外，提供最長達 104 週之短期停工補償與最長 15 年之長期按月給付。",
+        benefits: [
+          { title: "意外身故與 1–11 級失能保險金", detail: "意外事故 180 日內致死按保額給付；致成 1–11 級失能按失能等級表比例（5%～100%）給付一次金。" },
+          { title: "完全喪失工作能力（前 52 週→104 週→15 年）", detail: "前 52 週內每週按保額 <strong>7.5‰</strong> 給付；第 53～104 週每週減半為 <strong>3.75‰</strong>；若持續超過 2 年仍符合長期條件，轉為按月給付保額 <strong>1/120</strong>，最長 <strong>15 年（180 個月）</strong>。" },
+          { title: "部分喪失工作能力保險金", detail: "因意外導致僅能獲致部分報酬或部分不能勝任原來工作時，依條款約定比例給付部分補償金。" }
+        ],
+        cautions: [
+          { title: "2 年後認定標準轉趨嚴格", detail: "受領完全喪失工作能力保險金達 <strong>2 年</strong>後，若依教育程度與技能已具從事其他有報酬工作之能力（不論是否實際就業），即不再符合給付條件。" },
+          { title: "留意與 #17（AI）重複與職業等級", detail: "目前南山同時持有 #17（AI）與 #19（NAI）兩張具「喪失工作能力」性質之意外附約，職業變更須主動通知以免影響理賠比例。" }
+        ]
       }
     ];
 
@@ -1369,19 +1536,19 @@
         title: "身故與祝壽保障",
         color: "#D99B26",
         desc: "含一般疾病／意外身故、高齡祝壽，以及醫療／長照險之保費返還機制",
-        ids: [1, 2, 3, 4, 5, 7, 8, 9, 13]
+        ids: [1, 2, 3, 4, 5, 7, 8, 9, 13, 17, 18, 19]
       },
       {
         title: "失能與長期照顧扶助",
         color: "#8C5E3C",
-        desc: "涵蓋完全失能一次金、1–6 級失能年扶助、長照分期扶助與意外失能補助",
-        ids: [1, 2, 3, 4, 5, 8, 9, 10, 13]
+        desc: "涵蓋完全失能一次金、1–6 級失能年扶助、長照分期扶助與意外停工薪資補償",
+        ids: [1, 2, 3, 4, 5, 8, 9, 10, 13, 17, 18, 19]
       },
       {
-        title: "住院、手術與醫療補助",
+        title: "住院、手術與醫療實支／定額",
         color: "#1D88B8",
-        desc: "包含疾病／意外住院日額、定額手術、老年醫材補助與意外實支實付",
-        ids: [1, 7, 11, 12, 13]
+        desc: "含疾病＋意外醫療實支（#14 宏泰享醫靠）、終身定額醫療、住院手術與意外實支",
+        ids: [1, 7, 11, 12, 13, 14, 15, 16, 17]
       },
       {
         title: "癌症專屬保障",
@@ -1390,16 +1557,16 @@
         ids: [6, 7]
       },
       {
-        title: "意外事故、燒燙傷與責任",
+        title: "意外事故、骨折、燒燙傷與責任",
         color: "#D96B43",
-        desc: "特定交通／天災／海外增額、重大燒燙傷、顏面整型、骨折與第三人責任",
-        ids: [1, 9, 10, 11, 12, 13]
+        desc: "特定交通／天災增額、骨折與脫臼手術、停工補償、燒燙傷與第三人責任",
+        ids: [1, 9, 10, 11, 12, 13, 17, 18, 19]
       },
       {
         title: "豁免續期保費機制",
         color: "#2F7D4E",
         desc: "符合特定失能、長照或重度癌症條件時免繳後續保費且保障持續有效",
-        ids: [1, 2, 3, 4, 5, 6, 7, 8]
+        ids: [1, 2, 3, 4, 5, 6, 7, 8, 15]
       }
     ];
 
@@ -1437,7 +1604,13 @@
         10: "台壽好扶氣",
         11: "台壽新傷害日額",
         12: "台壽龍好意實支",
-        13: "富邦新十全大補"
+        13: "富邦新十全大補",
+        14: "宏泰享醫靠實支",
+        15: "富邦20PHIK附約",
+        16: "遠雄HJ4終身醫療",
+        17: "南山傷害附約AI",
+        18: "南山意外骨折PBBR",
+        19: "南山新傷害NAI"
       };
       return shortMap[p.id] || p.name;
     }

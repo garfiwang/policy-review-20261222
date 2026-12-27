@@ -1445,9 +1445,9 @@
           <p class="site-subtitle">
             <span>去識別化清單整理・客觀險種結構分析</span>
             <span class="subtitle-sep" aria-hidden="true">｜</span>
-            <span>整理日期：2026/12/23</span>
+            <span>更新日期：2026/12/27（補齊 6 張附約）</span>
             <span class="subtitle-sep" aria-hidden="true">｜</span>
-            <span>資料來源：壽險公會保險存摺截圖（共 15 筆紀錄）</span>
+            <span>資料來源：壽險公會保險存摺截圖（共 21 筆紀錄）</span>
           </p>
         </div>
         <div class="header-actions">
@@ -1476,17 +1476,29 @@
 
   <main>
     <div class="container">
+      <!-- Update Callout Banner -->
+      <div style="background:linear-gradient(135deg,#EDF7FC 0%,#FCF9F5 100%);border:1px solid #B3DCEB;border-left:5px solid #1D88B8;border-radius:14px;padding:14px 18px;margin-bottom:22px;box-shadow:var(--shadow-sm);font-size:13px;line-height:1.6;">
+        <div style="font-weight:800;color:#135E80;margin-bottom:4px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+          <span>2026/12/27 補件更新摘要</span>
+          <span style="background:#1D88B8;color:#FFFFFF;font-size:11px;padding:1px 8px;border-radius:999px;">新增 6 張有效附約</span>
+        </div>
+        <div style="color:var(--deepbrown);">
+          本次依據補傳之 5 張保險存摺明細截圖，新增 <strong>6 張有效附約</strong>（宏泰人壽、富邦人壽、遠雄人壽各 1 張健康險附約；南山人壽 3 張傷害險附約），並補齊 <strong>富邦平準終身壽險（20LWK）</strong> 等主約完整代號。
+          其中 <strong>「宏泰人壽享醫靠醫療費用健康保險附約」（11****2933-02）為涵蓋【疾病與意外】之醫療費用實支實付附約</strong>（正本理賠、住院手術與雜費共用額度）。
+        </div>
+      </div>
+
       <!-- Section 1: KPI Overview -->
       <section class="section" aria-label="總覽數據">
         <div class="section-heading">
           <h2>總覽數據摘要</h2>
-          <span>預設以 13 筆有效保單為統計基礎</span>
+          <span>預設以 19 筆有效保單為統計基礎</span>
         </div>
         <div class="kpi-grid">
           <div class="kpi-card">
             <div class="kpi-label">有效保單筆數</div>
-            <div class="kpi-value">13<small>筆</small></div>
-            <div class="kpi-desc">主約 10 筆・附約 3 筆（附約集中於台灣人壽同一保單號）</div>
+            <div class="kpi-value">19<small>筆</small></div>
+            <div class="kpi-desc">主約 10 筆・附約 9 筆（分布於南山、台壽、富邦、宏泰、遠雄）</div>
           </div>
           <div class="kpi-card kpi-health">
             <div class="kpi-label">承保保險公司</div>
@@ -1495,8 +1507,8 @@
           </div>
           <div class="kpi-card kpi-life">
             <div class="kpi-label">保障期間性質（有效）</div>
-            <div class="kpi-value">8<small>終身</small> / 5<small>定期</small></div>
-            <div class="kpi-desc">終身型 61.5%（人壽 5、健康 3）・一年期定期 38.5%（傷害 5）</div>
+            <div class="kpi-value">10<small>終身</small> / 9<small>定期</small></div>
+            <div class="kpi-desc">終身型 52.6%（人壽 5、健康 5）・一年期定期 47.4%（健康 1、傷害 8）</div>
           </div>
           <div class="kpi-card kpi-muted">
             <div class="kpi-label">歷史失效紀錄</div>
@@ -1510,20 +1522,20 @@
       <section class="section" aria-label="客觀結構分析圖表">
         <div class="section-heading">
           <h2>客觀險種與屬性結構</h2>
-          <span>依有效保單（13 筆）計算占比，並加註歷史失效紀錄</span>
+          <span>依有效保單（19 筆）計算占比，並加註歷史失效紀錄</span>
         </div>
 
         <div class="charts-grid">
           <div class="panel-card">
             <div class="panel-title-row">
               <h3 class="panel-title">險種大類分布</h3>
-              <span class="panel-meta">有效保單 13 筆</span>
+              <span class="panel-meta">有效保單 19 筆</span>
             </div>
             <div class="doughnut-layout">
               <div class="doughnut-box">
                 <canvas id="categoryChart" aria-label="有效保單險種大類分布環形圖"></canvas>
                 <div class="doughnut-center">
-                  <div class="dc-num">13</div>
+                  <div class="dc-num">19</div>
                   <div class="dc-lbl">有效保單筆數</div>
                 </div>
               </div>
@@ -1549,18 +1561,18 @@
               要保人歸屬結構
             </h3>
             <div class="stacked-bar" aria-hidden="true">
-              <div class="stacked-seg" style="width: 76.92%; background: var(--deepbrown);"></div>
-              <div class="stacked-seg" style="width: 15.38%; background: var(--life-color);"></div>
-              <div class="stacked-seg" style="width: 7.69%; background: var(--accident-color);"></div>
+              <div class="stacked-seg" style="width: 78.95%; background: var(--deepbrown);"></div>
+              <div class="stacked-seg" style="width: 15.79%; background: var(--life-color);"></div>
+              <div class="stacked-seg" style="width: 5.26%; background: var(--accident-color);"></div>
             </div>
             <div class="summary-rows">
               <div class="summary-row">
                 <span class="summary-row-left"><span class="swatch" style="background: var(--deepbrown);"></span>本人（賴O弘）</span>
-                <strong>10 筆（76.9%）</strong>
+                <strong>15 筆（78.9%）</strong>
               </div>
               <div class="summary-row">
                 <span class="summary-row-left"><span class="swatch" style="background: var(--life-color);"></span>非本人（吳OOOOOOO）</span>
-                <strong>2 筆（15.4%）</strong>
+                <strong>3 筆（15.8%）</strong>
               </div>
               <div class="summary-row">
                 <span class="summary-row-left"><span class="swatch" style="background: var(--accident-color);"></span>非本人（吳O桂）</span>
@@ -1575,21 +1587,21 @@
               保單形式分布
             </h3>
             <div class="stacked-bar" aria-hidden="true">
-              <div class="stacked-seg" style="width: 84.62%; background: var(--warmbrown);"></div>
-              <div class="stacked-seg" style="width: 15.38%; background: var(--health-color);"></div>
+              <div class="stacked-seg" style="width: 89.47%; background: var(--warmbrown);"></div>
+              <div class="stacked-seg" style="width: 10.53%; background: var(--health-color);"></div>
             </div>
             <div class="summary-rows">
               <div class="summary-row">
                 <span class="summary-row-left"><span class="swatch" style="background: var(--warmbrown);"></span>紙本保單</span>
-                <strong>11 筆（84.6%）</strong>
+                <strong>17 筆（89.5%）</strong>
               </div>
               <div class="summary-row">
                 <span class="summary-row-left"><span class="swatch" style="background: var(--health-color);"></span>電子保單（已存證）</span>
                 <strong>2 筆有效（另 2 筆失效）</strong>
               </div>
               <div class="summary-row">
-                <span class="summary-row-left"><span class="swatch" style="background: var(--inactive-color);"></span>電子已存證有效公司</span>
-                <strong>友邦人壽、富邦產物</strong>
+                <span class="summary-row-left"><span class="swatch" style="background: var(--inactive-color);"></span>實支實付型項目</span>
+                <strong>醫療 1 張＋意外 2 張</strong>
               </div>
             </div>
           </div>
@@ -1600,9 +1612,10 @@
               同號群組與續保脈絡
             </h3>
             <div class="group-note-list">
-              <div class="group-note-item"><strong>台灣人壽 10****3170：</strong>1 張傷害主約（-01）搭配 3 張一年期傷害附約，共 4 筆有效紀錄。</div>
-              <div class="group-note-item"><strong>富邦人壽 L1****5934：</strong>同組保單號 -01、-02 雙終身主約（要保人皆為吳OOOOOOO）。</div>
-              <div class="group-note-item"><strong>富邦產物新十全大補：</strong>近三年度連續續保軌跡（CH****0684 → 06****0179 → 06****1877）。</div>
+              <div class="group-note-item"><strong>南山人壽（2 組共 5 筆）：</strong>N2 主＋1 附約、U0 主＋2 附約。</div>
+              <div class="group-note-item"><strong>台灣人壽 10****3170：</strong>1 張傷害主約（-01）搭配 3 張傷害附約。</div>
+              <div class="group-note-item"><strong>富邦人壽 L1****5934：</strong>-01（20LWK 主＋20PHIK 附）、-02（丙型主）。</div>
+              <div class="group-note-item"><strong>宏泰／遠雄／富邦產：</strong>宏泰 1 主＋1 附（享醫靠）；遠雄 1 主＋1 附（HJ4）；富邦產近 3 年度續保。</div>
             </div>
           </div>
         </div>
@@ -1624,19 +1637,19 @@
                 <button type="button" class="tab-btn" role="tab" aria-selected="false" data-group="policyholder">依要保人區分</button>
               </div>
               <div class="status-pills" role="group" aria-label="有效與失效狀態篩選">
-                <button type="button" class="pill-btn active" data-status="有效">僅看有效 (13)</button>
-                <button type="button" class="pill-btn" data-status="全部">全部含失效 (15)</button>
+                <button type="button" class="pill-btn active" data-status="有效">僅看有效 (19)</button>
+                <button type="button" class="pill-btn" data-status="全部">全部含失效 (21)</button>
                 <button type="button" class="pill-btn" data-status="失效">僅看失效 (2)</button>
               </div>
             </div>
             <div class="controls-row-bottom">
               <div class="search-wrap">
                 <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-                <input type="text" id="searchInput" class="search-input" placeholder="搜尋公司、商品名稱、保單末四碼、標籤（如：終身、實支、長照）..." aria-label="搜尋保單" />
+                <input type="text" id="searchInput" class="search-input" placeholder="搜尋公司、商品名稱、保單末四碼、標籤（如：終身、實支、享醫靠、HJ4）..." aria-label="搜尋保單" />
                 <button type="button" id="searchClear" class="search-clear" title="清除搜尋" aria-label="清除搜尋">×</button>
               </div>
               <div class="controls-right-meta">
-                <div class="result-count" id="resultCount">目前顯示 <strong>13</strong> 筆保單</div>
+                <div class="result-count" id="resultCount">目前顯示 <strong>19</strong> 筆保單</div>
                 <div class="density-toggle" role="group" aria-label="檢視模式切換">
                   <button type="button" class="density-btn active" data-view="cards">
                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
@@ -1670,36 +1683,42 @@
 
   <footer class="site-footer">
     <div class="container">
-      <strong>問大師家族辦公室</strong>｜整理日期 2026-12-23｜去識別化保單整理與分類分析報告
+      <strong>問大師家族辦公室</strong>｜更新日期 2026-12-27｜去識別化保單整理與分類分析報告（共 21 筆紀錄／19 筆有效）
     </div>
   </footer>
 
   <script>
     const POLICIES = [
       { id: 1, category: "人壽保險", insurer: "友邦人壽", insurerType: "壽險", name: "友邦人壽滿扶保利率變動型終身保險", contractType: "主約", format: "電子保單", certified: true, status: "有效", maskedNo: "K0****1118", groupKey: "K0****1118", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["利變終身壽險", "失能扶助型態", "電子已存證"], note: "利率變動型終身人壽保險主約，具備終身壽險保障與宣告利率回饋機制；商品名稱含「扶保」，屬兼顧身故／失能扶助設計之終身型主約（實際給付項目與條件以保單條款為準）。" },
-      { id: 2, category: "人壽保險", insurer: "宏泰人壽", insurerType: "壽險", name: "宏泰人壽宏觀人生終身壽險(不分紅保單)", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "11****2933", groupKey: "11****2933", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["終身壽險", "不分紅"], note: "傳統型不分紅終身壽險主約，保障期間涵蓋終身，核心提供身故與完全失能保險金（實際給付項目以保單條款為準）。" },
-      { id: 3, category: "人壽保險", insurer: "富邦人壽", insurerType: "壽險", name: "富邦平準終身壽險", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "L1****5934-01", groupKey: "L1****5934", policyholder: "吳OOOOOOO", policyholderGroup: "非本人（吳OOOOOOO）", insured: "賴O弘", termType: "終身型", tags: ["平準型終身壽險", "同號系列 -01"], note: "傳統平準保額型終身壽險主約，保障額度於有效期間內維持固定；與同組保單號 -02 同屬要保人吳OOOOOOO名下之富邦人壽終身主約。" },
-      { id: 4, category: "人壽保險", insurer: "富邦人壽", insurerType: "壽險", name: "富邦終身壽險（丙型）", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "L1****5934-02", groupKey: "L1****5934", policyholder: "吳OOOOOOO", policyholderGroup: "非本人（吳OOOOOOO）", insured: "賴O弘", termType: "終身型", tags: ["終身壽險（丙型）", "同號系列 -02"], note: "傳統終身壽險主約（丙型之給付結構依早年商品條款約定為準）；與同組保單號 -01 並列為同一要保人名下之富邦人壽終身主約。" },
-      { id: 5, category: "人壽保險", insurer: "遠雄人壽", insurerType: "壽險", name: "遠雄人壽雄安心終身保險(106)FX7", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "10****0666", groupKey: "10****0666", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["終身壽險", "106年版 FX7"], note: "民國 106 年版（商品代碼 FX7）終身壽險主約，提供終身身故與完全失能保障，屬標準型終身壽險主約。" },
+      { id: 2, category: "人壽保險", insurer: "宏泰人壽", insurerType: "壽險", name: "宏泰人壽宏觀人生終身壽險(不分紅保單)", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "11****2933-01", groupKey: "11****2933", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["終身壽險", "不分紅", "附約載體"], note: "傳統型不分紅終身壽險主約，提供身故與完全失能保障；同保單號下附加「享醫靠醫療費用健康保險附約」（醫療實支實付）。" },
+      { id: 3, category: "人壽保險", insurer: "富邦人壽", insurerType: "壽險", name: "富邦平準終身壽險", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "L1****5934-01 (20LWK)", groupKey: "L1****5934", policyholder: "吳OOOOOOO", policyholderGroup: "非本人（吳OOOOOOO）", insured: "賴O弘", termType: "終身型", tags: ["平準型終身壽險", "代碼 20LWK", "附約載體"], note: "20 年期平準保額終身壽險主約（代碼 20LWK）；同組 -01 下附加「20PHIK 住院醫療定額給付終身健康保險附約」，要保人皆為吳OOOOOOO。" },
+      { id: 4, category: "人壽保險", insurer: "富邦人壽", insurerType: "壽險", name: "富邦終身壽險（丙型）", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "L1****5934-02", groupKey: "L1****5934", policyholder: "吳OOOOOOO", policyholderGroup: "非本人（吳OOOOOOO）", insured: "賴O弘", termType: "終身型", tags: ["終身壽險（丙型）", "同號系列 -02"], note: "傳統終身壽險主約（丙型之給付結構依早年商品條款約定為準）；與同組保單號 -01 並列為要保人吳OOOOOOO名下之富邦人壽終身主約。" },
+      { id: 5, category: "人壽保險", insurer: "遠雄人壽", insurerType: "壽險", name: "遠雄人壽雄安心終身保險(106)FX7", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "10****0666-00", groupKey: "10****0666", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["終身壽險", "106年版 FX7", "附約載體"], note: "民國 106 年版（代碼 FX7）終身壽險主約，提供身故、完全失能與失能安養扶助；同保單號下附加「新溫馨終身醫療健康保險附約(103)HJ4」。" },
       { id: 6, category: "健康保險", insurer: "元大人壽", insurerType: "壽險", name: "元大人壽終身防癌健康保險", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "HV****0012", groupKey: "HV****0012", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["終身防癌", "健康險主約"], note: "專為癌症風險設計之終身型健康保險主約，通常涵蓋初次罹癌及／或癌症治療相關定額給付項目（具體給付方式依條款為準）。" },
-      { id: 7, category: "健康保險", insurer: "南山人壽", insurerType: "壽險", name: "南山人壽新終身醫療保險", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "N2****7240", groupKey: "N2****7240", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["終身醫療", "定額型住院手術"], note: "傳統終身型醫療健康保險主約，一般採住院日額與手術定額給付機制，提供終身期間之基礎住院與手術醫療補助。" },
-      { id: 8, category: "健康保險", insurer: "南山人壽", insurerType: "壽險", name: "南山人壽美滿人生長期照顧終身保險", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "U0****0922", groupKey: "U0****0922", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["終身長期照顧", "長照給付"], note: "長期照顧終身健康保險主約，於符合生理功能障礙或認知功能障礙之長期照顧狀態時，依約提供一次性及／或定期分期照護給付。" },
+      { id: 7, category: "健康保險", insurer: "南山人壽", insurerType: "壽險", name: "南山人壽新終身醫療保險", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "N2****2401", groupKey: "N2****7240", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["終身醫療", "定額型住院手術", "附約載體"], note: "傳統定額型終身醫療健康保險主約，採住院日額與手術倍數給付；同保單號下附加「南山人壽傷害保險附約」。" },
+      { id: 8, category: "健康保險", insurer: "南山人壽", insurerType: "壽險", name: "南山人壽美滿人生長期照顧終身保險", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "U0****9221", groupKey: "U0****0922", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["終身長期照顧", "長照給付", "附約載體"], note: "長期照顧終身健康保險主約；同保單號下附加「新意外骨折及特定手術傷害保險附約」與「新傷害保險附約」2 張意外附約。" },
       { id: 9, category: "傷害保險", insurer: "台灣人壽", insurerType: "壽險", name: "台灣人壽好易保一年定期傷害保險", contractType: "主約", format: "紙本保單", certified: false, status: "有效", maskedNo: "10****3170-01", groupKey: "10****3170", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "一年期定期", tags: ["一年期意外主約", "附約載體"], note: "一年期定期傷害（意外）保險主約，針對非由疾病引起之外來突發意外事故提供身故與失能保障，並為同保單號下 3 張傷害附約之主約基礎。" },
       { id: 10, category: "傷害保險", insurer: "台灣人壽", insurerType: "壽險", name: "台灣人壽好扶氣一年定期重大傷害失能扶助保險給付附加條款 (本人)", contractType: "附約", format: "紙本保單", certified: false, status: "有效", maskedNo: "10****3170", groupKey: "10****3170", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "一年期定期", tags: ["意外重大失能扶助", "一年期附約"], note: "附加於台灣人壽傷害主約（10****3170）下之一年期附加條款，針對意外導致之重大失能提供失能扶助金給付。" },
       { id: 11, category: "傷害保險", insurer: "台灣人壽", insurerType: "壽險", name: "台灣人壽新傷害醫療保險金日額附約－本人", contractType: "附約", format: "紙本保單", certified: false, status: "有效", maskedNo: "10****3170", groupKey: "10****3170", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "一年期定期", tags: ["意外住院日額", "一年期附約"], note: "附加於台灣人壽傷害主約（10****3170）下之傷害醫療日額附約，因意外事故住院或符合條款約定之骨折未住院等情形時，按日額定額給付。" },
       { id: 12, category: "傷害保險", insurer: "台灣人壽", insurerType: "壽險", name: "台灣人壽龍好意實支實付型傷害醫療保險附約", contractType: "附約", format: "紙本保單", certified: false, status: "有效", maskedNo: "10****3170", groupKey: "10****3170", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "一年期定期", tags: ["意外醫療實支實付", "一年期附約"], note: "附加於台灣人壽傷害主約（10****3170）下之實支實付型傷害醫療附約，針對意外門診與住院之健保不給付自費醫療費用，在限額內憑收據核實給付。" },
       { id: 13, category: "傷害保險", insurer: "富邦產物", insurerType: "產險", name: "新十全大補增安心版(112.03)計畫A方案一", contractType: "主約", format: "電子保單", certified: true, status: "有效", maskedNo: "06****1877", groupKey: "富邦產物新十全大補", policyholder: "吳O桂", policyholderGroup: "非本人（吳O桂）", insured: "賴O弘", termType: "一年期定期", tags: ["產險綜合意外專案", "最新有效年度", "電子已存證"], note: "富邦產物一年期個人傷害綜合專案（計畫A方案一），整合意外身故失能、特定事故加倍與意外醫療等保障；為目前最新一年度之有效續保保單。" },
-      { id: 14, category: "傷害保險", insurer: "富邦產物", insurerType: "產險", name: "新十全大補增安心版(112.03)計畫A方案一", contractType: "主約", format: "電子保單", certified: true, status: "失效", maskedNo: "06****0179", groupKey: "富邦產物新十全大補", policyholder: "吳O桂", policyholderGroup: "非本人（吳O桂）", insured: "賴O弘", termType: "一年期定期", tags: ["歷史續保紀錄", "前年度保單"], note: "同款富邦產物一年期意外專案之前一年度保單，已由最新年度保單（06****1877）接續。" },
-      { id: 15, category: "傷害保險", insurer: "富邦產物", insurerType: "產險", name: "新十全大補增安心版(112.03)計畫A方案一", contractType: "主約", format: "電子保單", certified: true, status: "失效", maskedNo: "CH****0684", groupKey: "富邦產物新十全大補", policyholder: "吳O桂", policyholderGroup: "非本人（吳O桂）", insured: "賴O弘", termType: "一年期定期", tags: ["歷史續保紀錄", "更早年度保單"], note: "同款富邦產物一年期意外專案之更早年度保單；依保險存摺規定保留會員公司上傳日起兩年內之失效紀錄。" }
+      { id: 14, category: "健康保險", insurer: "宏泰人壽", insurerType: "壽險", name: "宏泰人壽享醫靠醫療費用健康保險附約", contractType: "附約", format: "紙本保單", certified: false, status: "有效", maskedNo: "11****2933-02", groupKey: "11****2933", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "一年期定期", tags: ["醫療費用實支實付", "疾病＋意外通用", "正本理賠", "本次新增"], note: "【2026/12/27 補件新增】一年期保證續保（最高 75 歲）之疾病＋意外「醫療實支實付」附約（NHS 系列），涵蓋每日病房費、住院雜費與手術共用額度及健保 227 門診手術。" },
+      { id: 15, category: "健康保險", insurer: "富邦人壽", insurerType: "壽險", name: "富邦住院醫療定額給付終身健康保險附約", contractType: "附約", format: "紙本保單", certified: false, status: "有效", maskedNo: "L1****5934-01 (20PHIK)", groupKey: "L1****5934", policyholder: "吳OOOOOOO", policyholderGroup: "非本人（吳OOOOOOO）", insured: "賴O弘", termType: "終身型", tags: ["終身醫療定額", "代碼 20PHIK", "本次新增"], note: "【2026/12/27 補件新增】附加於富邦平準終身壽險（20LWK）下之終身定額醫療附約，涵蓋住院日額、加護／燒燙傷病房、出院療養、住院前後門診與手術比率給付。" },
+      { id: 16, category: "健康保險", insurer: "遠雄人壽", insurerType: "壽險", name: "遠雄人壽新溫馨終身醫療健康保險附約(103)HJ4", contractType: "附約", format: "紙本保單", certified: false, status: "有效", maskedNo: "10****0666-01", groupKey: "10****0666", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "終身型", tags: ["終身醫療定額", "代碼 HJ4", "無理賠上限", "本次新增"], note: "【2026/12/27 補件新增】附加於遠雄 FX7 下之終身定額醫療附約，涵蓋住院日額（長天數加倍至 1.75 倍）、加護／燒燙傷、前後門診及住院／門診手術倍數表，且無累計理賠總上限。" },
+      { id: 17, category: "傷害保險", insurer: "南山人壽", insurerType: "壽險", name: "南山人壽傷害保險附約", contractType: "附約", format: "紙本保單", certified: false, status: "有效", maskedNo: "N2****2402", groupKey: "N2****7240", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "一年期定期", tags: ["意外身故失能", "工作能力補償 AI", "本次新增"], note: "【2026/12/27 補件新增】附加於南山新終身醫療主約下之傷害附約（AI 系列），除意外身故與失能外，特色為「喪失工作能力（薪資補償）」及意外住院／手術費用給付。" },
+      { id: 18, category: "傷害保險", insurer: "南山人壽", insurerType: "壽險", name: "南山人壽新意外骨折及特定手術傷害保險附約", contractType: "附約", format: "紙本保單", certified: false, status: "有效", maskedNo: "U0****9222", groupKey: "U0****0922", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "一年期定期", tags: ["意外骨折定額", "內臟／腦損傷／脫臼手術", "本次新增"], note: "【2026/12/27 補件新增】附加於南山美滿人生長照主約下之傷害附約（PBBR 系列），提供意外身故／全失能、依部位分級之骨折定額、內臟／腦損傷手術與脫臼切開手術給付。" },
+      { id: 19, category: "傷害保險", insurer: "南山人壽", insurerType: "壽險", name: "南山人壽新傷害保險附約", contractType: "附約", format: "紙本保單", certified: false, status: "有效", maskedNo: "U0****9223", groupKey: "U0****0922", policyholder: "賴O弘", policyholderGroup: "本人（賴O弘）", insured: "賴O弘", termType: "一年期定期", tags: ["意外身故失能", "工作能力補償 NAI", "本次新增"], note: "【2026/12/27 補件新增】附加於南山美滿人生長照主約下之新傷害附約（NAI 系列），涵蓋意外身故、1–11 級失能及完全／部分喪失工作能力給付（前 52 週→104 週→長期月付 15 年）。" },
+      { id: 20, category: "傷害保險", insurer: "富邦產物", insurerType: "產險", name: "新十全大補增安心版(112.03)計畫A方案一", contractType: "主約", format: "電子保單", certified: true, status: "失效", maskedNo: "06****0179", groupKey: "富邦產物新十全大補", policyholder: "吳O桂", policyholderGroup: "非本人（吳O桂）", insured: "賴O弘", termType: "一年期定期", tags: ["歷史續保紀錄", "前年度保單"], note: "同款富邦產物一年期意外專案之前一年度保單，已由最新年度保單（06****1877）接續。" },
+      { id: 21, category: "傷害保險", insurer: "富邦產物", insurerType: "產險", name: "新十全大補增安心版(112.03)計畫A方案一", contractType: "主約", format: "電子保單", certified: true, status: "失效", maskedNo: "CH****0684", groupKey: "富邦產物新十全大補", policyholder: "吳O桂", policyholderGroup: "非本人（吳O桂）", insured: "賴O弘", termType: "一年期定期", tags: ["歷史續保紀錄", "更早年度保單"], note: "同款富邦產物一年期意外專案之更早年度保單；依保險存摺規定保留會員公司上傳日起兩年內之失效紀錄。" }
     ];
 
     const CATEGORY_META = {
       "人壽保險": { cls: "cat-life", badgeCls: "badge-cat-life", color: "#D99B26", desc: "終身型主約（身故／失能保障與利變架構）" },
-      "健康保險": { cls: "cat-health", badgeCls: "badge-cat-health", color: "#1D88B8", desc: "終身型主約（防癌、醫療日額與長期照顧）" },
-      "傷害保險": { cls: "cat-accident", badgeCls: "badge-cat-accident", color: "#D96B43", desc: "一年期定期主約、附約與產險意外專案" }
+      "健康保險": { cls: "cat-health", badgeCls: "badge-cat-health", color: "#1D88B8", desc: "防癌、長照、終身定額醫療主附約與醫療實支實付附約" },
+      "傷害保險": { cls: "cat-accident", badgeCls: "badge-cat-accident", color: "#D96B43", desc: "一年期意外主約、骨折／工作補償／實支附約與產險專案" }
     };
 
-    const INSURER_ORDER = ["台灣人壽", "南山人壽", "富邦人壽", "友邦人壽", "宏泰人壽", "遠雄人壽", "元大人壽", "富邦產物"];
+    const INSURER_ORDER = ["南山人壽", "台灣人壽", "富邦人壽", "宏泰人壽", "遠雄人壽", "友邦人壽", "元大人壽", "富邦產物"];
     const POLICYHOLDER_ORDER = ["本人（賴O弘）", "非本人（吳OOOOOOO）", "非本人（吳O桂）"];
 
     const state = {
@@ -1785,7 +1804,7 @@
       const insurerCounts = insurerLabels.map(name => activePolicies.filter(p => p.insurer === name).length);
       const insurerColors = insurerLabels.map(name => {
         if (name === "台灣人壽" || name === "富邦產物") return "#D96B43";
-        if (name === "南山人壽" || name === "元大人壽") return "#1D88B8";
+        if (name === "南山人壽" || name === "元大人壽" || name === "宏泰人壽" || name === "遠雄人壽") return "#1D88B8";
         return "#D99B26";
       });
 
@@ -1817,7 +1836,7 @@
           scales: {
             x: {
               beginAtZero: true,
-              suggestedMax: 5,
+              suggestedMax: 6,
               ticks: { stepSize: 1, precision: 0, color: "#6B5347", font: { size: 11 } },
               grid: { color: "#EFE6D8" }
             },
@@ -1867,7 +1886,7 @@
         : `<span class="badge badge-status-active">● 有效</span>`;
 
       const tagsHtml = p.tags.map(t => `<span class="feature-tag">${escapeHtml(t)}</span>`).join("");
-      const detailTargetId = p.id <= 13 ? p.id : 13;
+      const detailTargetId = p.id <= 19 ? p.id : 13;
       const detailLinkHtml = `<a class="card-detail-link" href="coverage.html#policy-${detailTargetId}">查看理賠範圍與保障明細 →</a>`;
 
       return `
@@ -1928,27 +1947,17 @@
       subMap.forEach((groupItems, gKey) => {
         if (groupItems.length === 1) {
           chunks.push(renderCard(groupItems[0]));
-        } else if (gKey === "10****3170") {
+        } else if (gKey === "L1****5934") {
           const mains = groupItems.filter(i => i.contractType === "主約");
           const riders = groupItems.filter(i => i.contractType === "附約");
           chunks.push(`
             <div class="subgroup-box">
               <div class="subgroup-header">
-                <span>同保單號主附約群組：${escapeHtml(gKey)}</span>
+                <span>同組保單號系列：${escapeHtml(gKey)}（-01 含附約 ／ -02）</span>
                 <span class="subgroup-badge">主約 ${mains.length} 筆 ＋ 附約 ${riders.length} 筆</span>
               </div>
-              ${mains.map(renderCard).join("")}
+              <div class="subgroup-peers">${mains.map(renderCard).join("")}</div>
               ${riders.length ? `<div class="subgroup-riders">${riders.map(renderCard).join("")}</div>` : ""}
-            </div>
-          `);
-        } else if (gKey === "L1****5934") {
-          chunks.push(`
-            <div class="subgroup-box">
-              <div class="subgroup-header">
-                <span>同組保單號系列：${escapeHtml(gKey)}（-01 / -02）</span>
-                <span class="subgroup-badge">同要保人雙主約・共 ${groupItems.length} 筆</span>
-              </div>
-              <div class="subgroup-peers">${groupItems.map(renderCard).join("")}</div>
             </div>
           `);
         } else if (gKey === "富邦產物新十全大補") {
@@ -1965,7 +1974,18 @@
             </div>
           `);
         } else {
-          chunks.push(...groupItems.map(renderCard));
+          const mains = groupItems.filter(i => i.contractType === "主約");
+          const riders = groupItems.filter(i => i.contractType === "附約");
+          chunks.push(`
+            <div class="subgroup-box">
+              <div class="subgroup-header">
+                <span>同保單號主附約群組：${escapeHtml(gKey)}</span>
+                <span class="subgroup-badge">主約 ${mains.length} 筆 ＋ 附約 ${riders.length} 筆</span>
+              </div>
+              ${mains.map(renderCard).join("")}
+              ${riders.length ? `<div class="subgroup-riders">${riders.map(renderCard).join("")}</div>` : ""}
+            </div>
+          `);
         }
       });
 
